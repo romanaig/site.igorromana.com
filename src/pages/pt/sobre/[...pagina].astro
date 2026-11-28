@@ -1,0 +1,13 @@
+---
+// Sobre em PT.
+// Cada página PT tem o próprio arquivo de rota, como em EN: o Astro junta o CSS de tudo que a rota importa,
+// e uma rota só para todas misturava os estilos das páginas.
+// A página só é gerada quando todos os campos pt dela estão preenchidos (regra do build, seção 5).
+import About from '../../../components/pages/About.astro';
+import { getSite, ptCompleto, paths } from '../../../lib/site';
+
+export async function getStaticPaths() {
+  return ptCompleto(await getSite()) ? [{ params: { pagina: undefined } }] : [];
+}
+---
+<About lang="pt" alternate={paths.about('en')} />

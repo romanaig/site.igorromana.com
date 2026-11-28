@@ -52,3 +52,6 @@
 .hw-band{padding:24px}
 .hw-sempre{font-size:38px}
 }
+
+/* Em português o título tem cedilha e a cauda do Q: um pouco mais de entrelinha para não encostar na linha de baixo. */
+html[lang="pt-BR"] .hw-h2{line-height:1}

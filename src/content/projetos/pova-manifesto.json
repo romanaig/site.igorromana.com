@@ -16,31 +16,31 @@
  "ficha": {
   "cliente_rotulo": {
    "en": "Client",
-   "pt": ""
+   "pt": "Cliente"
   },
   "cliente_sub": {
    "en": "Pitch for the Brazil launch",
-   "pt": ""
+   "pt": "Concorrência para o lançamento no Brasil"
   },
   "meio": [
    {
     "rotulo": {
      "en": "Agency",
-     "pt": ""
+     "pt": "Agência"
     },
     "valor": {
      "en": "Cappuccino",
-     "pt": ""
+     "pt": "Cappuccino"
     }
    },
    {
     "rotulo": {
      "en": "Team",
-     "pt": ""
+     "pt": "Equipe"
     },
     "valor": {
      "en": "Creative direction by Camila Teshima and Diego Araujo Torres, art direction by Cristhian Fonteles",
-     "pt": ""
+     "pt": "Direção de criação de Camila Teshima e Diego Araujo Torres, direção de arte de Cristhian Fonteles"
     }
    }
   ]
@@ -48,36 +48,36 @@
  "etiqueta": "Pitch · unaired",
  "titulo": {
   "en": "POVA Manifesto",
-  "pt": ""
+  "pt": "Manifesto POVA"
  },
  "nome_card": {
   "en": "POVA Manifesto",
-  "pt": ""
+  "pt": "Manifesto POVA"
  },
  "resumo": {
   "en": "A pitch manifesto for POVA's phone launch in Brazil, built around the country coming together for the 2026 World Cup.",
-  "pt": ""
+  "pt": "Um manifesto de concorrência para o lançamento do celular POVA no Brasil, em torno do país se unindo na Copa de 2026."
  },
  "papel": {
   "en": "Animation & edit",
-  "pt": ""
+  "pt": "Animação e edição"
  },
  "duracao": {
   "en": "1 week",
-  "pt": ""
+  "pt": "1 semana"
  },
  "blocos": {
   "desafio": {
    "en": "POVA, Tecno's phone line, was launching in Brazil in time for the 2026 World Cup, and Cappuccino was pitching for the launch. The manifesto had to sell two things at once: the campaign's big idea, a whole people coming together around the Cup, and its tone.\n\nThe material was stock footage, the kind anyone can license, plus a few AI-generated images, and there was about a week to finish. The job was to make generic images feel like they could only belong to POVA.",
-   "pt": ""
+   "pt": "A POVA, linha de celulares da Tecno, chegava ao Brasil a tempo da Copa de 2026, e a Cappuccino disputava o lançamento. O manifesto precisava vender duas coisas de uma vez: a grande ideia da campanha, um povo inteiro se juntando em torno da Copa, e o tom dela.\n\nO material era stock, daquele que qualquer um licencia, mais algumas imagens geradas por IA, e havia cerca de uma semana para finalizar. O desafio era fazer imagens genéricas parecerem que só podiam ser da POVA."
   },
   "processo": {
    "en": "I treated the stock as raw material, not as the film. First the grade: every shot pulled into POVA's palette, so clips from different sources read as one world. On top, a layer of tech effects to give the images the brand's texture. The manifesto text moves on screen as animated type, so the idea is there to read, not just to hear.\n\nEven with stock and AI images in the mix, the edit stays organic: a lot of movement, people dancing, cut to the beat of the track, with a Brazilian swing for a brand arriving in the country. Creative direction by Camila Teshima and Diego Araujo Torres, art direction by Cristhian Fonteles.",
-   "pt": ""
+   "pt": "Tratei o stock como matéria-prima, não como o filme. Primeiro a cor: cada plano puxado para a paleta da POVA, para que clipes de fontes diferentes virassem um mundo só. Por cima, uma camada de efeitos tecnológicos para dar às imagens a textura da marca. O texto do manifesto se move na tela como tipografia animada, para a ideia ser lida, não só ouvida.\n\nMesmo com stock e IA na mistura, a montagem é orgânica: muito movimento, gente dançando, corte no ritmo da trilha, com o balanço brasileiro de uma marca chegando ao país. Direção de criação de Camila Teshima e Diego Araujo Torres, direção de arte de Cristhian Fonteles."
   },
   "resultado": {
    "en": "A 60-second manifesto, made in a week in 2026, that put the big idea on screen: a country united by the Cup, with the phone in every hand. The account went to another agency. The film stays here because it shows how I turn generic stock into a brand's voice on a tight deadline.",
-   "pt": ""
+   "pt": "Um manifesto de 60 segundos, feito em uma semana em 2026, que colocou a grande ideia na tela: um país unido pela Copa, com o celular em todas as mãos. A conta ficou com outra agência. O filme está aqui porque mostra como transformo stock genérico na voz de uma marca com prazo curto."
   }
  },
  "card": {
@@ -89,7 +89,7 @@
   "src": "/media/pova-manifesto/hero.mp4",
   "alt": {
    "en": "Loop from the manifesto: stock footage graded and layered with tech effects",
-   "pt": ""
+   "pt": "Loop do manifesto: stock tratado na cor, com efeitos tecnológicos"
   },
   "mascara": "r-pedaco",
   "poster": "/media/pova-manifesto/hero.webp"
@@ -99,7 +99,7 @@
   "url": "https://vimeo.com/1248531248",
   "rotulo": {
    "en": "Watch the manifesto",
-   "pt": ""
+   "pt": "Ver o manifesto"
   },
   "id": "1248531248"
  },
@@ -110,31 +110,31 @@
    "src": "/media/pova-manifesto/04.webp",
    "alt": {
     "en": "Giant yellow type reading PAÍS SE UNIR over a boy dancing in a street",
-    "pt": ""
+    "pt": "Letras amarelas gigantes PAÍS SE UNIR sobre um menino dançando na rua"
    },
    "classe": "q1",
    "legenda": {
     "en": "Manifesto type over stock",
-    "pt": ""
+    "pt": "Tipografia do manifesto sobre o stock"
    }
   },
   {
    "src": "/media/pova-manifesto/11.webp",
    "alt": {
     "en": "Two young men dancing on a viaduct railing above a downtown avenue",
-    "pt": ""
+    "pt": "Dois jovens dançando no parapeito de um viaduto sobre uma avenida do centro"
    },
    "classe": "q2",
    "legenda": {
     "en": "Stock, cut to the beat",
-    "pt": ""
+    "pt": "Stock cortado no ritmo"
    }
   },
   {
    "src": "/media/pova-manifesto/25.webp",
    "alt": {
     "en": "A phone skimming the rings of a planet in space",
-    "pt": ""
+    "pt": "Um celular raspando os anéis de um planeta no espaço"
    },
    "classe": "q3",
    "estilo": "--h:300px",
@@ -142,19 +142,19 @@
    "rasgado": true,
    "legenda": {
     "en": "Product moment",
-    "pt": ""
+    "pt": "Momento do produto"
    }
   },
   {
    "src": "/media/pova-manifesto/54.webp",
    "alt": {
     "en": "End card: a woman holding a phone, repeated three times, beside NO PIQUE DO MEU POVA",
-    "pt": ""
+    "pt": "Cartela final: mulher segurando um celular, repetida três vezes, ao lado de NO PIQUE DO MEU POVA"
    },
    "classe": "q4",
    "legenda": {
     "en": "End card",
-    "pt": ""
+    "pt": "Cartela final"
    }
   }
  ],
@@ -164,7 +164,7 @@
    "poster": "/media/pova-manifesto/loop.webp",
    "alt": {
     "en": "Loop: a selfie on the street, then the phone in hand with a map open",
-    "pt": ""
+    "pt": "Loop: uma selfie na rua, depois o celular na mão com um mapa aberto"
    },
    "classe": "s1",
    "mascara": "r-vertical_v3",
@@ -174,7 +174,7 @@
    "src": "/media/pova-manifesto/36_fans.webp",
    "alt": {
     "en": "Fans in Brazil shirts cheering together in a crowd",
-    "pt": ""
+    "pt": "Torcedores com camisa do Brasil comemorando juntos"
    },
    "classe": "s2",
    "mascara": "r-horizontal"
@@ -183,7 +183,7 @@
    "src": "/media/pova-manifesto/25.webp",
    "alt": {
     "en": "A phone skimming the rings of a planet in space",
-    "pt": ""
+    "pt": "Um celular raspando os anéis de um planeta no espaço"
    },
    "classe": "s3",
    "mascara": "r-tira-diagonal"
@@ -192,7 +192,7 @@
    "src": "/media/pova-manifesto/54.webp",
    "alt": {
     "en": "End card: a woman holding a phone, repeated three times, beside NO PIQUE DO MEU POVA",
-    "pt": ""
+    "pt": "Cartela final: mulher segurando um celular, repetida três vezes, ao lado de NO PIQUE DO MEU POVA"
    },
    "classe": "s4",
    "mascara": "r-diagonal"
@@ -215,7 +215,7 @@
   },
   "descricao": {
    "en": "A 60-second pitch manifesto for POVA's arrival in Brazil: stock footage graded, layered with effects, typed and cut to the beat.",
-   "pt": ""
+   "pt": "Manifesto de 60 s para a chegada da POVA ao Brasil: stock tratado na cor, com efeitos, tipografia e corte no ritmo."
   },
   "og": "/media/og/pova-manifesto.jpg"
  },
@@ -223,13 +223,13 @@
   "src": "/media/pova-manifesto/28_phone.webp",
   "alt": {
    "en": "A fan in a Brazil shirt grins at a POVA phone held sideways",
-   "pt": ""
+   "pt": "Torcedor com camisa do Brasil sorri para um celular POVA na horizontal"
   },
   "classe": "brief",
   "mascara": "r-canto"
  },
  "resultado_legenda": {
   "en": "Frames from the pitch film. The loop runs in black and white; hover for color.",
-  "pt": ""
+  "pt": "Quadros do filme de concorrência. O loop roda em preto e branco; passe o mouse para ver a cor."
  }
 }

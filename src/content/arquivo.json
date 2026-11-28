@@ -2,13 +2,13 @@
  {
   "titulo": {
    "en": "POVA Manifesto",
-   "pt": ""
+   "pt": "Manifesto POVA"
   },
   "ano": "2026",
   "cliente": "POVA · Cappuccino",
   "papel": {
    "en": "Animation & edit",
-   "pt": ""
+   "pt": "Animação e edição"
   },
   "etiqueta": "Pitch · unaired",
   "id": "case-pova-manifesto",
@@ -19,13 +19,13 @@
  {
   "titulo": {
    "en": "Social for four brands",
-   "pt": ""
+   "pt": "Social para quatro marcas"
   },
   "ano": "2026",
   "cliente": "Universal · Blowtex · Ração Max · Hits",
   "papel": {
    "en": "Animation & edit",
-   "pt": ""
+   "pt": "Animação e edição"
   },
   "etiqueta": "Aired",
   "id": "case-social-medias",
@@ -36,13 +36,13 @@
  {
   "titulo": {
    "en": "Grupo Carrefour Brasil, 50 years",
-   "pt": ""
+   "pt": "Grupo Carrefour Brasil, 50 anos"
   },
   "ano": "2025",
   "cliente": "Grupo Carrefour Brasil · Cappuccino",
   "papel": {
    "en": "Edit",
-   "pt": ""
+   "pt": "Edição"
   },
   "etiqueta": "Aired",
   "id": "carrefour-50-anos",
@@ -57,13 +57,13 @@
  {
   "titulo": {
    "en": "Momento Cruzamentos podcast",
-   "pt": ""
+   "pt": "Podcast Momento Cruzamentos"
   },
   "ano": "2025",
   "cliente": "Grupo Carrefour Brasil · Cappuccino",
   "papel": {
    "en": "Edit",
-   "pt": ""
+   "pt": "Edição"
   },
   "etiqueta": "Aired",
   "id": "carrefour-podcast-cruzamentos",
@@ -78,13 +78,13 @@
  {
   "titulo": {
    "en": "Terror Noturno",
-   "pt": ""
+   "pt": "Terror Noturno"
   },
   "ano": "2025",
   "cliente": "Stage show",
   "papel": {
    "en": "Design & promo edit",
-   "pt": ""
+   "pt": "Design e edição de divulgação"
   },
   "etiqueta": "Aired",
   "id": "terror-noturno",
@@ -94,18 +94,19 @@
     "rotulo": "Behance"
    }
   ],
-  "ordem": 5
+  "ordem": 5,
+  "cliente_pt": "Espetáculo de palco"
  },
  {
   "titulo": {
    "en": "Lista Preta channel pack",
-   "pt": ""
+   "pt": "Pacote do canal Lista Preta"
   },
   "ano": "2025",
   "cliente": "Lista Preta",
   "papel": {
    "en": "Animation",
-   "pt": ""
+   "pt": "Animação"
   },
   "etiqueta": "Aired",
   "id": "lista-preta-video-yt-pack",
@@ -124,13 +125,13 @@
  {
   "titulo": {
    "en": "Lizard Cult social videos",
-   "pt": ""
+   "pt": "Vídeos para redes do Lizard Cult"
   },
   "ano": "2025",
   "cliente": "Lizard Cult",
   "papel": {
    "en": "Edit",
-   "pt": ""
+   "pt": "Edição"
   },
   "etiqueta": "Aired",
   "id": "social-lizard-cult",
@@ -145,13 +146,13 @@
  {
   "titulo": {
    "en": "LUAPSY, Switchblade",
-   "pt": ""
+   "pt": "LUAPSY, Switchblade"
   },
   "ano": "2024",
   "cliente": "LUAPSY · 17zero1 & Studio 7",
   "papel": {
    "en": "Post & VFX",
-   "pt": ""
+   "pt": "Pós e efeitos"
   },
   "etiqueta": "Aired",
   "id": "luapsy-switchblade",
@@ -166,13 +167,13 @@
  {
   "titulo": {
    "en": "Halloween special, short film",
-   "pt": ""
+   "pt": "Especial de Halloween, curta"
   },
   "ano": "2024",
   "cliente": "With Preto Vidal (writer & actor)",
   "papel": {
    "en": "Direction, camera & edit",
-   "pt": ""
+   "pt": "Direção, câmera e edição"
   },
   "etiqueta": "Personal",
   "id": "halloween-special-short-film",
@@ -182,18 +183,19 @@
     "rotulo": "YouTube"
    }
   ],
-  "ordem": 9
+  "ordem": 9,
+  "cliente_pt": "Com Preto Vidal (roteiro e atuação)"
  },
  {
   "titulo": {
    "en": "Desenrola aí",
-   "pt": ""
+   "pt": "Desenrola aí"
   },
   "ano": "2023",
   "cliente": "Desenrola aí",
   "papel": {
    "en": "Art direction & animation",
-   "pt": ""
+   "pt": "Direção de arte e animação"
   },
   "etiqueta": "Aired",
   "id": "case-desenrola",
@@ -204,13 +206,13 @@
  {
   "titulo": {
    "en": "OneOnco 2023 opening film",
-   "pt": ""
+   "pt": "Filme de abertura OneOnco 2023"
   },
   "ano": "2023",
   "cliente": "Janssen",
   "papel": {
    "en": "Animation & edit",
-   "pt": ""
+   "pt": "Animação e edição"
   },
   "etiqueta": "Internal",
   "id": "oneonco-2023-video-abertura-evento",
@@ -225,13 +227,13 @@
  {
   "titulo": {
    "en": "Immunization jingle, 50 years",
-   "pt": ""
+   "pt": "Jingle de vacinação, 50 anos"
   },
   "ano": "2023",
   "cliente": "MSD",
   "papel": {
    "en": "Animation & edit",
-   "pt": ""
+   "pt": "Animação e edição"
   },
   "etiqueta": "Aired",
   "id": "jingle-msd-50-anos",
@@ -246,13 +248,13 @@
  {
   "titulo": {
    "en": "Gloob New Year",
-   "pt": ""
+   "pt": "Ano Novo Gloob"
   },
   "ano": "2021",
   "cliente": "Gloob · Piloto TV",
   "papel": {
    "en": "Animation",
-   "pt": ""
+   "pt": "Animação"
   },
   "etiqueta": "Aired",
   "id": "case-gloob-aniversario",
@@ -263,13 +265,13 @@
  {
   "titulo": {
    "en": "Bathrooms that change lives",
-   "pt": ""
+   "pt": "Banheiros que mudam vidas"
   },
   "ano": "2020",
   "cliente": "Neve · PlayGround",
   "papel": {
    "en": "Art direction & storyboard",
-   "pt": ""
+   "pt": "Direção de arte e storyboard"
   },
   "etiqueta": "Aired",
   "id": "case-neve-banheiros",
@@ -280,13 +282,13 @@
  {
   "titulo": {
    "en": "Mobly store films",
-   "pt": ""
+   "pt": "Filmes das lojas Mobly"
   },
   "ano": "2020",
   "cliente": "Mobly",
   "papel": {
    "en": "Edit",
-   "pt": ""
+   "pt": "Edição"
   },
   "etiqueta": "Aired",
   "id": "abertura-lojas-mobly",
@@ -305,13 +307,13 @@
  {
   "titulo": {
    "en": "Word Stacks game ad",
-   "pt": ""
+   "pt": "Anúncio do jogo Word Stacks"
   },
   "ano": "2020",
   "cliente": "Fanatee",
   "papel": {
    "en": "Animation & edit",
-   "pt": ""
+   "pt": "Animação e edição"
   },
   "etiqueta": "Aired",
   "id": "fanatee",
@@ -326,13 +328,13 @@
  {
   "titulo": {
    "en": "Effie Awards case film",
-   "pt": ""
+   "pt": "Filme-case para o Effie Awards"
   },
   "ano": "2019",
   "cliente": "Doritos",
   "papel": {
    "en": "Edit",
-   "pt": ""
+   "pt": "Edição"
   },
   "etiqueta": "Internal",
   "id": "doritos-effie-awards-2019",
@@ -347,13 +349,13 @@
  {
   "titulo": {
    "en": "Internal health news",
-   "pt": ""
+   "pt": "Notícias internas de saúde"
   },
   "ano": "2019",
   "cliente": "Fleury",
   "papel": {
    "en": "Edit",
-   "pt": ""
+   "pt": "Edição"
   },
   "etiqueta": "Internal",
   "id": "fleury-endomarketing",
@@ -368,13 +370,13 @@
  {
   "titulo": {
    "en": "3D titles for retail",
-   "pt": ""
+   "pt": "Títulos 3D para varejo"
   },
   "ano": "2019",
   "cliente": "Retail",
   "papel": {
    "en": "3D animation",
-   "pt": ""
+   "pt": "Animação 3D"
   },
   "etiqueta": "Aired",
   "id": "titulos-para-varejo",
@@ -384,18 +386,19 @@
     "rotulo": "Behance"
    }
   ],
-  "ordem": 19
+  "ordem": 19,
+  "cliente_pt": "Varejo"
  },
  {
   "titulo": {
    "en": "Satisfaction Looping",
-   "pt": ""
+   "pt": "Satisfaction Looping"
   },
   "ano": "2019",
   "cliente": "Personal",
   "papel": {
    "en": "3D animation",
-   "pt": ""
+   "pt": "Animação 3D"
   },
   "etiqueta": "Personal",
   "id": "satisfaction-looping",
@@ -405,18 +408,19 @@
     "rotulo": "Vimeo"
    }
   ],
-  "ordem": 20
+  "ordem": 20,
+  "cliente_pt": "Pessoal"
  },
  {
   "titulo": {
    "en": "Tchoose shirt launch",
-   "pt": ""
+   "pt": "Lançamento da camisa Tchoose"
   },
   "ano": "2019",
   "cliente": "Tchoose",
   "papel": {
    "en": "Animation",
-   "pt": ""
+   "pt": "Animação"
   },
   "etiqueta": "Aired",
   "id": "tchoose",
@@ -431,13 +435,13 @@
  {
   "titulo": {
    "en": "Kiabi Happy Job",
-   "pt": ""
+   "pt": "Kiabi Happy Job"
   },
   "ano": "2018",
   "cliente": "Kiabi",
   "papel": {
    "en": "Edit",
-   "pt": ""
+   "pt": "Edição"
   },
   "etiqueta": "Aired",
   "id": "kiabi-happy-job",
@@ -452,13 +456,13 @@
  {
   "titulo": {
    "en": "Kiabi online launch",
-   "pt": ""
+   "pt": "Lançamento online da Kiabi"
   },
   "ano": "2018",
   "cliente": "Kiabi · For",
   "papel": {
    "en": "Animation & edit",
-   "pt": ""
+   "pt": "Animação e edição"
   },
   "etiqueta": "Aired",
   "id": "kiabi-campanha-online",
@@ -473,13 +477,13 @@
  {
   "titulo": {
    "en": "Jadlog bumper",
-   "pt": ""
+   "pt": "Vinheta Jadlog"
   },
   "ano": "2018",
   "cliente": "Jadlog",
   "papel": {
    "en": "Animation",
-   "pt": ""
+   "pt": "Animação"
   },
   "etiqueta": "Aired",
   "id": "bumper-jadlog",
@@ -494,13 +498,13 @@
  {
   "titulo": {
    "en": "Kiabi first store opening",
-   "pt": ""
+   "pt": "Inauguração da primeira loja Kiabi"
   },
   "ano": "2018",
   "cliente": "Kiabi",
   "papel": {
    "en": "Direction & edit",
-   "pt": ""
+   "pt": "Direção e montagem"
   },
   "etiqueta": "Aired",
   "id": "inauguracao-kiabi",
@@ -515,13 +519,13 @@
  {
   "titulo": {
    "en": "Proficiency exam film",
-   "pt": ""
+   "pt": "Filme do exame de proficiência"
   },
   "ano": "2018",
   "cliente": "Aliança Francesa",
   "papel": {
    "en": "Art direction & illustration",
-   "pt": ""
+   "pt": "Direção de arte e ilustração"
   },
   "etiqueta": "Aired",
   "id": "alianca-francesa-exame-de-proficiencia",
@@ -536,13 +540,13 @@
  {
   "titulo": {
    "en": "Jasmine manifesto",
-   "pt": ""
+   "pt": "Manifesto Jasmine"
   },
   "ano": "2018",
   "cliente": "Jasmine",
   "papel": {
    "en": "Edit",
-   "pt": ""
+   "pt": "Edição"
   },
   "etiqueta": "Pitch · unaired",
   "id": "manifesto-jasmine",
@@ -557,13 +561,13 @@
  {
   "titulo": {
    "en": "Kiabi 2018 campaign film",
-   "pt": ""
+   "pt": "Filme de campanha Kiabi 2018"
   },
   "ano": "2018",
   "cliente": "Kiabi · For",
   "papel": {
    "en": "Animation & edit",
-   "pt": ""
+   "pt": "Animação e edição"
   },
   "etiqueta": "Aired",
   "id": "kiabi-2018-filme-1",
@@ -578,13 +582,13 @@
  {
   "titulo": {
    "en": "Escolha Segura YouTube channel",
-   "pt": ""
+   "pt": "Canal Escolha Segura no YouTube"
   },
   "ano": "2018",
   "cliente": "Escolha Segura",
   "papel": {
    "en": "Branding, design & motion",
-   "pt": ""
+   "pt": "Branding, design e motion"
   },
   "etiqueta": "Aired",
   "id": "escolha-segura",
@@ -603,13 +607,13 @@
  {
   "titulo": {
    "en": "Everything DiSC manifesto",
-   "pt": ""
+   "pt": "Manifesto Everything DiSC"
   },
   "ano": "2018",
   "cliente": "Everything DiSC · For",
   "papel": {
    "en": "Edit",
-   "pt": ""
+   "pt": "Edição"
   },
   "etiqueta": "Pitch · unaired",
   "id": "manifesto-disc",
@@ -624,13 +628,13 @@
  {
   "titulo": {
    "en": "Aiknow manifesto",
-   "pt": ""
+   "pt": "Manifesto Aiknow"
   },
   "ano": "2018",
   "cliente": "Aiknow · For",
   "papel": {
    "en": "Design, branding & edit",
-   "pt": ""
+   "pt": "Design, branding e edição"
   },
   "etiqueta": "Pitch · unaired",
   "id": "manifesto-aiknow",
@@ -645,13 +649,13 @@
  {
   "titulo": {
    "en": "Kiabi social ads",
-   "pt": ""
+   "pt": "Anúncios da Kiabi para redes"
   },
   "ano": "2018",
   "cliente": "Kiabi",
   "papel": {
    "en": "Animation & edit",
-   "pt": ""
+   "pt": "Animação e edição"
   },
   "etiqueta": "Aired",
   "id": "campanhas-kiabi-social",
@@ -661,13 +665,13 @@
  {
   "titulo": {
    "en": "Le Club Accor manifesto",
-   "pt": ""
+   "pt": "Manifesto Le Club Accor"
   },
   "ano": "2017",
   "cliente": "Le Club Accor · For",
   "papel": {
    "en": "Edit",
-   "pt": ""
+   "pt": "Edição"
   },
   "etiqueta": "Pitch · unaired",
   "id": "manifesto-accor",
@@ -682,13 +686,13 @@
  {
   "titulo": {
    "en": "April Seguros manifesto",
-   "pt": ""
+   "pt": "Manifesto April Seguros"
   },
   "ano": "2017",
   "cliente": "April Seguros · For",
   "papel": {
    "en": "Edit",
-   "pt": ""
+   "pt": "Edição"
   },
   "etiqueta": "Pitch · unaired",
   "id": "manifesto-april",
@@ -703,13 +707,13 @@
  {
   "titulo": {
    "en": "Guarani manifesto",
-   "pt": ""
+   "pt": "Manifesto Guarani"
   },
   "ano": "2017",
   "cliente": "Guarani · For",
   "papel": {
    "en": "Edit",
-   "pt": ""
+   "pt": "Edição"
   },
   "etiqueta": "Pitch · unaired",
   "id": "manifesto-guarani",
@@ -724,13 +728,13 @@
  {
   "titulo": {
    "en": "Bari Brasil Film Fest titles",
-   "pt": ""
+   "pt": "Vinhetas do Bari Brasil Film Fest"
   },
   "ano": "2017",
   "cliente": "Bari Brasil Film Fest",
   "papel": {
    "en": "Title animation",
-   "pt": ""
+   "pt": "Animação de títulos"
   },
   "etiqueta": "Aired",
   "id": "bari-brasil-film-fest",
@@ -745,13 +749,13 @@
  {
   "titulo": {
    "en": "AXA insurance campaign",
-   "pt": ""
+   "pt": "Campanha de seguros AXA"
   },
   "ano": "2017",
   "cliente": "AXA Seguros · For",
   "papel": {
    "en": "Edit",
-   "pt": ""
+   "pt": "Edição"
   },
   "etiqueta": "Aired",
   "id": "campanha-axa",
@@ -766,13 +770,13 @@
  {
   "titulo": {
    "en": "Cetelem campaign",
-   "pt": ""
+   "pt": "Campanha Cetelem"
   },
   "ano": "2017",
   "cliente": "Cetelem · For",
   "papel": {
    "en": "Edit",
-   "pt": ""
+   "pt": "Edição"
   },
   "etiqueta": "Aired",
   "id": "campanha-cetelem",
@@ -788,13 +792,13 @@
   "id": "manifestos-de-campanhas",
   "titulo": {
    "en": "Campaign manifestos",
-   "pt": ""
+   "pt": "Manifestos de campanha"
   },
   "ano": "2017–2019",
   "cliente": "Various · For",
   "papel": {
    "en": "Edit",
-   "pt": ""
+   "pt": "Edição"
   },
   "etiqueta": "Pitch · unaired",
   "links": [
@@ -804,6 +808,7 @@
    }
   ],
   "so_mesa": true,
-  "ordem": 39
+  "ordem": 39,
+  "cliente_pt": "Vários · For"
  }
 ]

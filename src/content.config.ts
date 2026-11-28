@@ -120,6 +120,7 @@ const arquivo = defineCollection({
     titulo: L,
     ano: z.string(),
     cliente: z.string(),
+    cliente_pt: z.string().optional(), // só quando o nome tem palavras em inglês
     papel: L,
     etiqueta: z.enum(['Aired', 'Pitch · unaired', 'Internal', 'Personal']),
     links: z.array(z.object({ url: z.string().url(), rotulo: z.string() })).default([]),

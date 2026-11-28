@@ -16,31 +16,31 @@
  "ficha": {
   "cliente_rotulo": {
    "en": "Client",
-   "pt": ""
+   "pt": "Cliente"
   },
   "cliente_sub": {
    "en": "YouTube podcast",
-   "pt": ""
+   "pt": "Podcast no YouTube"
   },
   "meio": [
    {
     "rotulo": {
      "en": "Direction & edit",
-     "pt": ""
+     "pt": "Direção e montagem"
     },
     "valor": {
      "en": "Maxuel Mello",
-     "pt": ""
+     "pt": "Maxuel Mello"
     }
    },
    {
     "rotulo": {
      "en": "Team",
-     "pt": ""
+     "pt": "Equipe"
     },
     "valor": {
      "en": "2 people",
-     "pt": ""
+     "pt": "2 pessoas"
     }
    }
   ]
@@ -48,36 +48,36 @@
  "etiqueta": "Aired",
  "titulo": {
   "en": "Desenrola aí",
-  "pt": ""
+  "pt": "Desenrola aí"
  },
  "nome_card": {
   "en": "Desenrola aí",
-  "pt": ""
+  "pt": "Desenrola aí"
  },
  "resumo": {
   "en": "Art direction and animation for the opening, lower thirds and transitions of Desenrola aí, a political podcast on YouTube.",
-  "pt": ""
+  "pt": "Direção de arte e animação da abertura, dos lower thirds e das transições do Desenrola aí, um podcast de política no YouTube."
  },
  "papel": {
   "en": "Art direction & animation",
-  "pt": ""
+  "pt": "Direção de arte e animação"
  },
  "duracao": {
   "en": "2 weeks",
-  "pt": ""
+  "pt": "2 semanas"
  },
  "blocos": {
   "desafio": {
    "en": "Desenrola aí is a YouTube podcast that debates politics and society for a progressive audience from Brazil's urban peripheries. Maxuel Mello directs and edits it, and he needed the show to look like one: an opening, lower thirds and transitions he could drop into every episode.\n\nThe catch was time. The package had to be ready fast and keep working, episode after episode.",
-   "pt": ""
+   "pt": "Desenrola aí é um podcast no YouTube que debate política e sociedade para um público progressista das periferias urbanas do Brasil. Maxuel Mello dirige e edita, e precisava que o programa tivesse cara de programa: abertura, lower thirds e transições que ele pudesse encaixar em todo episódio.\n\nO problema era o tempo. O pacote precisava ficar pronto rápido e continuar funcionando, episódio após episódio."
   },
   "processo": {
    "en": "I went with collage: cut-out paper and images, assembled like a poster. Cut-outs are quick to make and quick to animate, which mattered on this deadline. So I built one library of cut-outs first and pulled every piece from it. The same shapes open the show, carry names and topics in the lower thirds, and wipe between segments.\n\nOne library, three uses. It kept the package consistent and let me move fast. I timed the opening to its own track. Even the show's name assembles itself on screen from the same scraps.",
-   "pt": ""
+   "pt": "Fui de colagem: papel e imagens recortadas, montados como um cartaz. Recorte é rápido de fazer e rápido de animar, o que pesava nesse prazo. Então montei primeiro uma biblioteca de recortes e tirei todas as peças dela. As mesmas formas abrem o programa, carregam nomes e temas nos lower thirds e fazem a passagem entre os blocos.\n\nUma biblioteca, três usos. O pacote ficou consistente e eu pude andar rápido. Cronometrei a abertura pela trilha própria. Até o nome do programa se monta na tela com os mesmos pedaços."
   },
   "resultado": {
    "en": "An opening cut to its own track, plus lower thirds and transitions, all built from one cut-out library. The package still runs in the channel's episodes today, and Maxuel drops it into each new one himself. Made in two weeks, in 2023.",
-   "pt": ""
+   "pt": "Uma abertura montada na própria trilha, mais lower thirds e transições, tudo de uma só biblioteca de recortes. O pacote segue nos episódios do canal, e o próprio Maxuel o aplica em cada um. Feito em duas semanas, em 2023."
   }
  },
  "card": {
@@ -90,7 +90,7 @@
   "poster": "/media/desenrola/loop.webp",
   "alt": {
    "en": "Loop from the opening: cut-out paper and type assembling on screen",
-   "pt": ""
+   "pt": "Loop da abertura: papel recortado e letras se montando na tela"
   },
   "mascara": "r-vertical_v2"
  },
@@ -99,7 +99,7 @@
   "url": "https://www.youtube.com/@DesenrolaeN%C3%A3oMeEnrola",
   "rotulo": {
    "en": "Watch the channel",
-   "pt": ""
+   "pt": "Ver o canal"
   }
  },
  "mix": false,
@@ -109,48 +109,48 @@
    "src": "/media/desenrola/e1_tr.webp",
    "alt": {
     "en": "Transition: torn paper with printed text, a purple and yellow spray band, and the letters DES in cyan",
-    "pt": ""
+    "pt": "Transição: papel rasgado com texto impresso, faixa de spray roxa e amarela e as letras DES em ciano"
    },
    "classe": "q1",
    "legenda": {
     "en": "Transition: the opening's scraps, reused",
-    "pt": ""
+    "pt": "Transição: os recortes da abertura, reaproveitados"
    }
   },
   {
    "src": "/media/desenrola/e2_card.webp",
    "alt": {
     "en": "Data card: a torn purple strip with a statistic and its source, over the host in the studio",
-    "pt": ""
+    "pt": "Cartela de dados: tira roxa rasgada com uma estatística e a fonte, sobre o apresentador no estúdio"
    },
    "classe": "q2",
    "legenda": {
     "en": "Data card from the same torn paper",
-    "pt": ""
+    "pt": "Cartela de dados no mesmo papel rasgado"
    }
   },
   {
    "src": "/media/desenrola/e1_lt.webp",
    "alt": {
     "en": "Lower third: the host's name on a purple brush stroke with yellow and cyan spray dots",
-    "pt": ""
+    "pt": "Lower third: nome do apresentador sobre pincelada roxa com pontos de spray amarelo e ciano"
    },
    "classe": "q3",
    "legenda": {
     "en": "Lower third: host",
-    "pt": ""
+    "pt": "Lower third: apresentador"
    }
   },
   {
    "src": "/media/desenrola/e2_tr.webp",
    "alt": {
     "en": "Transition: a torn edge opens from printed text to a rainbow flag",
-    "pt": ""
+    "pt": "Transição: uma borda rasgada abre do texto impresso para uma bandeira arco-íris"
    },
    "classe": "q4",
    "legenda": {
     "en": "Transition into a topic",
-    "pt": ""
+    "pt": "Transição para um tema"
    }
   }
  ],
@@ -159,7 +159,7 @@
    "src": "/media/desenrola/e2_lt.webp",
    "alt": {
     "en": "Lower third over a two-shot: the guest's name and job on the purple stroke",
-    "pt": ""
+    "pt": "Lower third sobre os dois em quadro: nome e profissão do convidado na pincelada roxa"
    },
    "classe": "s1",
    "mascara": "r-diagonal"
@@ -168,7 +168,7 @@
    "src": "/media/desenrola/e3_handle.webp",
    "alt": {
     "en": "The guest's social handle on the same purple stroke",
-    "pt": ""
+    "pt": "Perfil do convidado nas redes sobre a mesma pincelada roxa"
    },
    "classe": "s2",
    "mascara": "r-vertical_v2"
@@ -177,7 +177,7 @@
    "src": "/media/desenrola/02.webp",
    "alt": {
     "en": "Yellow spray burst on purple above torn paper, the letters DES in cyan",
-    "pt": ""
+    "pt": "Explosão de spray amarelo no roxo sobre papel rasgado, com as letras DES em ciano"
    },
    "classe": "s3",
    "mascara": "r-tira-diagonal"
@@ -186,7 +186,7 @@
    "src": "/media/desenrola/05.webp",
    "alt": {
     "en": "Purple halftone hands holding a leaf, cyan letters AÍ, orange spray on torn paper",
-    "pt": ""
+    "pt": "Mãos em retícula roxa segurando uma folha, letras AÍ em ciano e spray laranja sobre papel rasgado"
    },
    "classe": "s4",
    "mascara": "r-canto"
@@ -209,7 +209,7 @@
   },
   "descricao": {
    "en": "Collage opening, lower thirds and transitions for a YouTube podcast, all animated from one cut-out library on a short deadline.",
-   "pt": ""
+   "pt": "Abertura, lower thirds e transições em colagem para um podcast no YouTube, tudo animado de uma só biblioteca de recortes."
   },
   "og": "/media/og/desenrola.jpg"
  },
@@ -218,13 +218,13 @@
   "src": "/media/desenrola/07.webp",
   "alt": {
    "en": "Desenrola aí logo in purple stencil type on torn paper, with orange spray and hanging sneakers",
-   "pt": ""
+   "pt": "Logo do Desenrola aí em letras estêncil roxas sobre papel rasgado, com spray laranja e tênis pendurados"
   },
   "classe": "brief",
   "mascara": "r-horizontal"
  },
  "resultado_legenda": {
   "en": "Frames from the episodes on the Desenrola e Não Me Enrola channel, 2023.",
-  "pt": ""
+  "pt": "Quadros dos episódios do canal Desenrola e Não Me Enrola, 2023."
  }
 }

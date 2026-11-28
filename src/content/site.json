@@ -13,7 +13,7 @@
     },
     "frase": {
       "en": "Drawn on paper, animated and cut on screen.",
-      "pt": ""
+      "pt": "Desenhado no papel, animado e montado na tela."
     },
     "disponibilidade": {
       "en": "Remote · GMT-3",
@@ -31,15 +31,15 @@
       },
       "corpo": {
         "en": "Hi Igor, here's the project.\n\nName:\nCompany:\nDeadline:\nBudget:\nLink:",
-        "pt": ""
+        "pt": "Oi, Igor, o projeto é este.\n\nNome:\nEmpresa:\nPrazo:\nVerba:\nLink:"
       },
       "chamada_home": {
         "en": "Got a brief?\nSend it over.",
-        "pt": ""
+        "pt": "Tem um briefing?\nManda pra cá."
       },
       "chamada_case": {
         "en": "Have a film\nto make?",
-        "pt": ""
+        "pt": "Tem um filme\npra fazer?"
       }
     },
     "reel": {
@@ -105,12 +105,12 @@
       {
         "texto": {
           "en": "…not only an awesome human being but also an amazing professional. He consistently focuses not only on creative ways to produce a film that meets client expectations but also on meeting consumer expectations. He knows how to contribute to brand building and how to engage an audience.",
-          "pt": ""
+          "pt": "…não só um ser humano incrível, mas também um profissional excelente. Ele busca sempre formas criativas de produzir um filme que atenda às expectativas do cliente e também às do consumidor. Sabe contribuir para a construção de marca e envolver o público."
         },
         "autor": "Milton Cebola Mastrocessario",
         "cargo": {
           "en": "Partner & Creative Director, FORIN In-house Agency · managed Igor directly",
-          "pt": ""
+          "pt": "Sócio e Diretor de Criação, FORIN In-house Agency · foi gestor direto do Igor"
         },
         "link": "https://www.linkedin.com/in/milton-cebola-mastrocessario-8a84815/",
         "cor": 4,
@@ -119,12 +119,12 @@
       {
         "texto": {
           "en": "Igor is a deeply committed professional who delivers quality work even under heavy pressure and high demand. Proactive, he always researches to bring innovation and good references to the work. With impeccable taste, the work he delivers always delights clients. Highly recommended.",
-          "pt": ""
+          "pt": "O Igor é um profissional super comprometido e que consegue entregar um trabalho de qualidade, mesmo sob forte pressão por alta demanda. Pró ativo, sempre faz pesquisas para trazer inovação e boas referências para os trabalhos. De um bom gosto irreparável, os trabalhos entregues por esse meu colega, sempre encantam os clientes. Altamente recomendável."
         },
         "autor": "Mayra Gaino",
         "cargo": {
           "en": "Project Manager, Account · worked with Igor on the same team",
-          "pt": ""
+          "pt": "Gerente de Projetos, Atendimento · trabalhou com o Igor na mesma equipe"
         },
         "link": "https://www.linkedin.com/in/mayra-gaino-77037644/",
         "cor": 2
@@ -133,22 +133,22 @@
     "sobre": {
       "titulo": {
         "en": "About",
-        "pt": ""
+        "pt": "Sobre"
       },
       "lead": {
         "en": "Motion designer and editor based in São Paulo.",
-        "pt": ""
+        "pt": "Motion designer e editor, em São Paulo."
       },
       "texto": {
         "en": "I'm Igor Romana. I studied graphic design at Belas Artes and have spent over ten years animating and cutting in agencies and production companies. With the agency Cappuccino, I animate and edit for Carrefour, Ajinomoto, Blowtex and Universal. Before that, I worked on campaigns for Globo, Samsung, Jack Daniel's, Budweiser, Decathlon, AXA Seguros and Banco Santander, and on films for Neve and Gloob.\n\nI start on paper and think about the whole pipeline. I've drawn since I was six, and because I animate and edit, I draw already knowing how a frame will move and where it will be cut. Outside client work I paint, and I've shown in group exhibitions in São Paulo. Years behind a drum kit gave me discipline and an ear for timing.\n\nI work remotely on GMT-3, which overlaps well with Europe and the Americas.",
-        "pt": ""
+        "pt": "Sou Igor Romana. Estudei design gráfico na Belas Artes e há mais de dez anos animo e monto em agências e produtoras. Com a agência Cappuccino, animo e edito para Carrefour, Ajinomoto, Blowtex e Universal. Antes disso, trabalhei em campanhas para Globo, Samsung, Jack Daniel's, Budweiser, Decathlon, AXA Seguros e Banco Santander, e em filmes para Neve e Gloob.\n\nComeço no papel e penso no pipeline inteiro. Desenho desde os seis anos e, como animo e edito, já desenho sabendo como o quadro vai se mexer e onde vai ser cortado. Fora dos trabalhos para clientes, pinto, e já participei de exposições coletivas em São Paulo. Anos atrás de uma bateria me deram disciplina e ouvido para o tempo.\n\nTrabalho remoto em GMT-3, com boa sobreposição de horário com a Europa e as Américas."
       },
       "fotos": [
         {
           "src": "/media/sobre/igor-janela.webp",
           "alt": {
             "en": "Igor Romana leaning on an open window, São Paulo buildings behind",
-            "pt": ""
+            "pt": "Igor Romana apoiado numa janela aberta, com prédios de São Paulo ao fundo"
           },
           "mascara": "r-vertical_v2",
           "classe": "ab-p1"
@@ -157,7 +157,7 @@
           "src": "/media/sobre/igor-close.webp",
           "alt": {
             "en": "Close portrait of Igor Romana in profile, by a window",
-            "pt": ""
+            "pt": "Retrato próximo de Igor Romana de perfil, junto a uma janela"
           },
           "mascara": "r-pedaco",
           "classe": "ab-p2"
@@ -166,207 +166,207 @@
       "cv_rotulo": {
         "en": {
           "en": "Download CV (EN)",
-          "pt": ""
+          "pt": "Baixar CV (EN)"
         },
         "pt": {
           "en": "Download CV (PT)",
-          "pt": ""
+          "pt": "Baixar CV (PT)"
         }
       },
       "trajetoria_titulo": {
         "en": "Trajectory",
-        "pt": ""
+        "pt": "Trajetória"
       },
       "trajetoria": [
         {
           "quando": {
             "en": "Apr 2024 – now",
-            "pt": ""
+            "pt": "abr 2024 – hoje"
           },
           "papel": {
             "en": "Editor & Motion Designer",
-            "pt": ""
+            "pt": "Editor e Motion Designer"
           },
           "onde": {
             "en": "Cappuccino (agency)",
-            "pt": ""
+            "pt": "Cappuccino (agência)"
           },
           "detalhe": {
             "en": "Films, manifestos and social pieces for Ajinomoto, Carrefour, Blowtex, Fogo de Chão and Universal",
-            "pt": ""
+            "pt": "Filmes, manifestos e peças para redes de Ajinomoto, Carrefour, Blowtex, Fogo de Chão e Universal"
           },
           "cor": 1
         },
         {
           "quando": {
             "en": "2020 – 2023",
-            "pt": ""
+            "pt": "2020 – 2023"
           },
           "papel": {
             "en": "Freelance projects",
-            "pt": ""
+            "pt": "Projetos freelance"
           },
           "onde": {
             "en": "Neve, Desenrola aí",
-            "pt": ""
+            "pt": "Neve, Desenrola aí"
           },
           "detalhe": {
             "en": "Art direction and storyboard, a podcast graphics package",
-            "pt": ""
+            "pt": "Direção de arte e storyboard, um pacote gráfico para podcast"
           },
           "cor": 5
         },
         {
           "quando": {
             "en": "Oct 2022 – Mar 2024",
-            "pt": ""
+            "pt": "out 2022 – mar 2024"
           },
           "papel": {
             "en": "Editor & Motion Designer",
-            "pt": ""
+            "pt": "Editor e Motion Designer"
           },
           "onde": {
             "en": "Tugarê Group",
-            "pt": ""
+            "pt": "Tugarê Group"
           },
           "detalhe": {
             "en": "Videos and social media",
-            "pt": ""
+            "pt": "Vídeos e redes sociais"
           },
           "cor": 2
         },
         {
           "quando": {
             "en": "Oct 2021 – May 2022",
-            "pt": ""
+            "pt": "out 2021 – mai 2022"
           },
           "papel": {
             "en": "Motion Designer, freelance",
-            "pt": ""
+            "pt": "Motion Designer, freelance"
           },
           "onde": {
             "en": "Piloto TV",
-            "pt": ""
+            "pt": "Piloto TV"
           },
           "detalhe": {
             "en": "Media and ad campaigns for Globo and Globoplay; character animation for Gloob New Year",
-            "pt": ""
+            "pt": "Campanhas de mídia e publicidade para Globo e Globoplay; animação de personagens para o Ano Novo Gloob"
           },
           "cor": 3
         },
         {
           "quando": {
             "en": "Mar – Sep 2021",
-            "pt": ""
+            "pt": "mar – set 2021"
           },
           "papel": {
             "en": "Motion Designer, freelance",
-            "pt": ""
+            "pt": "Motion Designer, freelance"
           },
           "onde": {
             "en": "Mutato (agency)",
-            "pt": ""
+            "pt": "Mutato (agência)"
           },
           "detalhe": {
             "en": "Media campaigns for Samsung and Jack Daniel’s",
-            "pt": ""
+            "pt": "Campanhas de mídia para Samsung e Jack Daniel’s"
           },
           "cor": 4
         },
         {
           "quando": {
             "en": "2019 – 2021",
-            "pt": ""
+            "pt": "2019 – 2021"
           },
           "papel": {
             "en": "Full Motion Designer",
-            "pt": ""
+            "pt": "Full Motion Designer"
           },
           "onde": {
             "en": "Pullse (agency)",
-            "pt": ""
+            "pt": "Pullse (agência)"
           },
           "detalhe": {
             "en": "Retail animation, endomarketing for BMG, content and ads for Le Biscuit",
-            "pt": ""
+            "pt": "Animação para varejo, endomarketing para o BMG, conteúdo e anúncios para a Le Biscuit"
           },
           "cor": 5
         },
         {
           "quando": {
             "en": "2017 – 2019",
-            "pt": ""
+            "pt": "2017 – 2019"
           },
           "papel": {
             "en": "Video Lead",
-            "pt": ""
+            "pt": "Líder de vídeo"
           },
           "onde": {
             "en": "For / Focus on Results",
-            "pt": ""
+            "pt": "For / Focus on Results"
           },
           "detalhe": {
             "en": "Ran the video area alone (production, edit, motion, art direction): launch campaigns, manifestos, films for Kiabi, Grupo RD, Fleury",
-            "pt": ""
+            "pt": "Cuidei sozinho da área de vídeo (produção, montagem, motion, direção de arte): campanhas de lançamento, manifestos, filmes para Kiabi, Grupo RD e Fleury"
           },
           "cor": 1
         },
         {
           "quando": {
             "en": "2016 – 2017",
-            "pt": ""
+            "pt": "2016 – 2017"
           },
           "papel": {
             "en": "Animator & art director",
-            "pt": ""
+            "pt": "Animador e diretor de arte"
           },
           "onde": {
             "en": "Mãe Joana House",
-            "pt": ""
+            "pt": "Mãe Joana House"
           },
           "detalhe": {
             "en": "Educational videos and games",
-            "pt": ""
+            "pt": "Vídeos e jogos educativos"
           },
           "cor": 2
         },
         {
           "quando": {
             "en": "2014 – 2016",
-            "pt": ""
+            "pt": "2014 – 2016"
           },
           "papel": {
             "en": "Video Lead",
-            "pt": ""
+            "pt": "Líder de vídeo"
           },
           "onde": {
             "en": "Uni (agency)",
-            "pt": ""
+            "pt": "Uni (agência)"
           },
           "detalhe": {
             "en": "Ran the video area alone: internal films for Syngenta and Santander",
-            "pt": ""
+            "pt": "Cuidei sozinho da área de vídeo: filmes internos para Syngenta e Santander"
           },
           "cor": 3
         }
       ],
       "formacao_titulo": {
         "en": "Education",
-        "pt": ""
+        "pt": "Formação"
       },
       "formacao": [
         {
           "quando": {
             "en": "2014",
-            "pt": ""
+            "pt": "2014"
           },
           "papel": {
             "en": "Bachelor in Graphic Design",
-            "pt": ""
+            "pt": "Bacharelado em Design Gráfico"
           },
           "onde": {
             "en": "Centro Universitário Belas Artes",
-            "pt": ""
+            "pt": "Centro Universitário Belas Artes"
           },
           "detalhe": {
             "en": "",
@@ -377,15 +377,15 @@
         {
           "quando": {
             "en": "2020 – now",
-            "pt": ""
+            "pt": "2020 – hoje"
           },
           "papel": {
             "en": "Advanced Visual Studies",
-            "pt": ""
+            "pt": "Estudos Visuais Avançados"
           },
           "onde": {
             "en": "with José Paulo Latorre",
-            "pt": ""
+            "pt": "com José Paulo Latorre"
           },
           "detalhe": {
             "en": "",
@@ -396,15 +396,15 @@
         {
           "quando": {
             "en": "2018 – 2019",
-            "pt": ""
+            "pt": "2018 – 2019"
           },
           "papel": {
             "en": "Animation & Design Bootcamps",
-            "pt": ""
+            "pt": "Bootcamps de animação e design"
           },
           "onde": {
             "en": "School of Motion · Cinema 4D (Lynda)",
-            "pt": ""
+            "pt": "School of Motion · Cinema 4D (Lynda)"
           },
           "detalhe": {
             "en": "",
@@ -415,15 +415,15 @@
         {
           "quando": {
             "en": "2026",
-            "pt": ""
+            "pt": "2026"
           },
           "papel": {
             "en": "Set Design for Stop-Motion",
-            "pt": ""
+            "pt": "Cenografia para stop-motion"
           },
           "onde": {
             "en": "SpCine",
-            "pt": ""
+            "pt": "SpCine"
           },
           "detalhe": {
             "en": "",
@@ -434,24 +434,24 @@
       ],
       "ia_titulo": {
         "en": "How I use AI",
-        "pt": ""
+        "pt": "Como uso IA"
       },
       "ia": {
         "en": "AI gives my work structure and room to grow. It takes on research, references, first directions and quick tests, and that frees the hours I need to build the context myself, with my own line and my own ideas. I use it as a real assistant: one that lets me push limits fast and on my own terms.\n\nThis site is an example. I planned it with Claude: the case interviews, a map of the project, the design system, the first drafts of this copy. For clients, the same method means more tests, with clear direction.\n\nDay to day, I use a video compressor I built with it, and it keeps my schedule in order. Now testing: prompt workflows for video and AI-assisted editing.\n\nThere is a line I keep. The drawing, the idea and the final call are mine. AI suggests; I decide what stays.",
-        "pt": ""
+        "pt": "A IA dá ao meu trabalho estrutura e espaço para crescer. Ela cuida de pesquisa, referências, primeiras direções e testes rápidos, e isso libera as horas de que preciso para construir o contexto eu mesmo, com o meu traço e as minhas ideias. Uso como uma assistente de verdade, que me deixa testar limites com velocidade e do meu jeito.\n\nEste site é um exemplo. Planejei com o Claude: as entrevistas dos cases, um mapa do projeto, o design system, os primeiros rascunhos dos textos. Para clientes, o mesmo método significa mais testes, com direção clara.\n\nNo dia a dia, uso um compressor de vídeo que construí com ela, e ela mantém minha agenda em ordem. Em teste: fluxos de prompt para vídeo e edição com IA.\n\nTem um limite que eu mantenho. O desenho, a ideia e a decisão final são meus. A IA sugere; eu decido o que fica."
       },
       "arte_titulo": {
         "en": "Outside client work,\nI paint.",
-        "pt": ""
+        "pt": "Fora dos clientes,\neu pinto."
       },
       "arte_texto": {
         "en": "Oil and encaustic on canvas, in series. The same hand that draws the storyboards.",
-        "pt": ""
+        "pt": "Óleo e encáustica sobre tela, em séries. A mesma mão que desenha os storyboards."
       },
       "arte_botao": {
         "rotulo": {
           "en": "See the paintings on Instagram",
-          "pt": ""
+          "pt": "Ver as pinturas no Instagram"
         },
         "url": "https://www.instagram.com/romanaig"
       },
@@ -459,16 +459,16 @@
         "src": "/media/sobre/flores-de-ipe.webp",
         "alt": {
           "en": "Flores de ipê sobre mesa vermelha, a painting of yellow ipê flowers in a violet vase on a red table, hung in a living room",
-          "pt": ""
+          "pt": "Flores de ipê sobre mesa vermelha, pintura de ipês amarelos num vaso violeta sobre mesa vermelha, na parede de uma sala"
         },
         "legenda": {
           "en": "Ipê Flowers on a Red Table",
-          "pt": ""
+          "pt": "Flores de ipê sobre mesa vermelha"
         }
       },
       "contato_extra": {
         "en": "Reply within one working day",
-        "pt": ""
+        "pt": "Resposta em até um dia útil"
       }
     },
     "cv": {
@@ -560,157 +560,199 @@
       },
       "cases_titulo": {
         "en": "Selected work",
-        "pt": ""
+        "pt": "Trabalhos selecionados"
       },
       "logos_titulo": {
         "en": "Brands",
-        "pt": ""
+        "pt": "Marcas"
       },
       "depoimentos_titulo": {
         "en": "Word from clients",
-        "pt": ""
+        "pt": "O que dizem os clientes"
       },
       "mesa_rotulo": {
         "en": "Work table: click a cut-out for details",
-        "pt": ""
+        "pt": "Mesa de trabalhos: clique num recorte para ver os detalhes"
       },
       "mesa_dica": {
         "en": "Swipe through the frames",
-        "pt": ""
+        "pt": "Deslize pelos quadros"
       },
       "ver_arquivo": {
         "en": "See the full archive",
-        "pt": ""
+        "pt": "Ver o arquivo completo"
       },
       "ver_case": {
         "en": "View case",
-        "pt": ""
+        "pt": "Ver case"
       },
       "assistir": {
         "en": "Watch",
-        "pt": ""
+        "pt": "Assistir"
       },
       "nova_aba": {
         "en": "opens in a new tab",
-        "pt": ""
+        "pt": "abre em nova aba"
       },
       "fechar": {
         "en": "Close",
-        "pt": ""
+        "pt": "Fechar"
       },
       "reel": {
         "en": "Play reel",
-        "pt": ""
+        "pt": "Ver reel"
       },
       "reel_aria": {
         "en": "Play reel on Vimeo, with sound",
-        "pt": ""
+        "pt": "Ver reel no Vimeo, com som"
       },
       "video_pausar": {
         "en": "Pause background video",
-        "pt": ""
+        "pt": "Pausar vídeo de fundo"
       },
       "video_tocar": {
         "en": "Play background video",
-        "pt": ""
+        "pt": "Tocar vídeo de fundo"
       },
       "proximo_case": {
         "en": "Next case",
-        "pt": ""
+        "pt": "Próximo case"
       },
       "ficha": {
         "cliente": {
           "en": "Client",
-          "pt": ""
+          "pt": "Cliente"
         },
         "agencia": {
           "en": "Agency",
-          "pt": ""
+          "pt": "Agência"
         },
         "papel": {
           "en": "Role",
-          "pt": ""
+          "pt": "Papel"
         },
         "producao": {
           "en": "Production",
-          "pt": ""
+          "pt": "Produção"
         },
         "equipe": {
           "en": "Team",
-          "pt": ""
+          "pt": "Equipe"
         },
         "ano": {
           "en": "Year",
-          "pt": ""
+          "pt": "Ano"
         },
         "duracao": {
           "en": "Duration",
-          "pt": ""
+          "pt": "Duração"
         },
         "status": {
           "en": "Status",
-          "pt": ""
+          "pt": "Status"
         }
       },
       "blocos": {
         "desafio": {
           "en": "Brief",
-          "pt": ""
+          "pt": "Briefing"
         },
         "processo": {
           "en": "Process",
-          "pt": ""
+          "pt": "Processo"
         },
         "resultado": {
           "en": "Result",
-          "pt": ""
+          "pt": "Resultado"
         }
       },
       "fatos": {
         "en": "Project facts",
-        "pt": ""
+        "pt": "Ficha do projeto"
       },
       "erro404": {
         "titulo": {
           "en": "Lost frame",
-          "pt": ""
+          "pt": "Quadro perdido"
         },
         "frase": {
           "en": "This page isn't here. Maybe it got cut in the edit.",
-          "pt": ""
+          "pt": "Esta página não está aqui. Talvez tenha caído na montagem."
         },
         "link": {
           "en": "Back to home",
-          "pt": ""
+          "pt": "Voltar ao início"
         }
       },
       "arquivo": {
         "titulo": {
           "en": "Archive",
-          "pt": ""
+          "pt": "Arquivo"
         },
         "lead": {
           "en": "Everything else, by year: older jobs, pitches and personal pieces, for anyone who wants to dig deeper. The five cases come first.",
-          "pt": ""
+          "pt": "Todo o resto, ano a ano: trabalhos antigos, concorrências e peças pessoais, para quem quiser ir mais fundo. Os cinco cases vêm primeiro."
         },
         "nota": {
           "en": "Some films are still being uploaded to Vimeo. Until then, they're listed without a link.",
-          "pt": ""
+          "pt": "Alguns filmes ainda estão subindo para o Vimeo. Até lá, aparecem sem link."
         },
         "case": {
           "en": "Case",
-          "pt": ""
+          "pt": "Case"
         },
         "descricao": {
           "en": "Every job by Igor Romana, by year: films, social pieces, pitches and personal work, with links to watch.",
-          "pt": ""
+          "pt": "Todos os trabalhos de Igor Romana, ano a ano: filmes, peças para redes, concorrências e projetos pessoais, com links para assistir."
         }
+      },
+      "etiquetas": {
+        "Aired": {
+          "en": "Aired",
+          "pt": "Exibido"
+        },
+        "Pitch · unaired": {
+          "en": "Pitch · unaired",
+          "pt": "Pitch · não veiculado"
+        },
+        "Internal": {
+          "en": "Internal",
+          "pt": "Interno"
+        },
+        "Personal": {
+          "en": "Personal",
+          "pt": "Pessoal"
+        }
+      },
+      "detalhes": {
+        "en": "Details",
+        "pt": "Detalhes"
+      },
+      "em_plataforma": {
+        "en": "on",
+        "pt": "no"
+      },
+      "carrossel_rotulo": {
+        "en": "Work, swipe sideways",
+        "pt": "Trabalhos, deslize para o lado"
+      },
+      "menu_rotulo": {
+        "en": "Main",
+        "pt": "Menu principal"
+      },
+      "logo_de": {
+        "en": "{} logo",
+        "pt": "Logo {}"
+      },
+      "parte": {
+        "en": "Part",
+        "pt": "Parte"
       }
     },
     "processo": {
       "rotulo": {
         "en": "How I work",
-        "pt": ""
+        "pt": "Como trabalho"
       },
       "titulo": {
         "en": [
@@ -718,21 +760,25 @@
           "Speeds up on screen.",
           "Decided by me."
         ],
-        "pt": []
+        "pt": [
+          "Começa no papel.",
+          "Acelera na tela.",
+          "Quem decide sou eu."
+        ]
       },
       "lead": {
         "en": "A job moves in four steps. Paper sets the rules, the machine speeds them up, the numbers decide.",
-        "pt": ""
+        "pt": "Um job passa por quatro etapas. O papel define as regras, a máquina acelera, os números decidem."
       },
       "etapas": [
         {
           "titulo": {
             "en": "Analog",
-            "pt": ""
+            "pt": "Analógico"
           },
           "texto": {
             "en": "I start on paper because that is how the brain works. Analog. Sketch, storyboard, cut-outs: the rules of the piece are set here.",
-            "pt": ""
+            "pt": "Começo no papel porque é assim que o cérebro funciona. Analógico. Esboço, storyboard, recortes: as regras da peça nascem aqui."
           },
           "chips": {
             "en": [
@@ -741,17 +787,22 @@
               "Storyboard",
               "Cut-outs"
             ],
-            "pt": []
+            "pt": [
+              "Briefing + contexto",
+              "Esboço",
+              "Storyboard",
+              "Recortes"
+            ]
           }
         },
         {
           "titulo": {
             "en": "Synthetic",
-            "pt": ""
+            "pt": "Sintético"
           },
           "texto": {
             "en": "Then it goes fast, inside the rules the paper set. It helps build a solid context, so less time goes to the search and more to the decision.",
-            "pt": ""
+            "pt": "Depois vai rápido, dentro das regras que o papel definiu. Ajuda a construir um contexto sólido: menos tempo na busca, mais na decisão."
           },
           "chips": {
             "en": [
@@ -759,7 +810,11 @@
               "References",
               "Directions"
             ],
-            "pt": []
+            "pt": [
+              "Pesquisa",
+              "Referências",
+              "Direções"
+            ]
           },
           "ganhos": {
             "en": [
@@ -767,17 +822,21 @@
               "Focus",
               "Accuracy"
             ],
-            "pt": []
+            "pt": [
+              "Tempo",
+              "Foco",
+              "Precisão"
+            ]
           }
         },
         {
           "titulo": {
             "en": "Ping-pong",
-            "pt": ""
+            "pt": "Pingue-pongue"
           },
           "texto": {
             "en": "Pencil adjusts, machine iterates, back and forth until the edges blur.",
-            "pt": ""
+            "pt": "O lápis ajusta, a máquina itera, vai e volta até as bordas sumirem."
           },
           "chips": {
             "en": [
@@ -786,38 +845,46 @@
               "Pencil adjusts",
               "Machine iterates"
             ],
-            "pt": []
+            "pt": [
+              "Lápis ajusta",
+              "Máquina itera",
+              "Lápis ajusta",
+              "Máquina itera"
+            ]
           }
         },
         {
           "titulo": {
             "en": "Test",
-            "pt": ""
+            "pt": "Teste"
           },
           "texto": {
             "en": "Quick tests bring the numbers. The numbers decide: improve it, or close it.",
-            "pt": ""
+            "pt": "Testes rápidos trazem os números. Os números decidem: melhorar ou encerrar."
           },
           "chips": {
             "en": [
               "Improve",
               "Close"
             ],
-            "pt": []
+            "pt": [
+              "Melhorar",
+              "Encerrar"
+            ]
           },
           "nota": {
             "en": "Every test logged, every call explained.",
-            "pt": ""
+            "pt": "Todo teste registrado, toda escolha explicada."
           }
         }
       ],
       "loop": {
         "en": "frees hours for context",
-        "pt": ""
+        "pt": "libera horas para o contexto"
       },
       "sempre_rotulo": {
         "en": "Always mine",
-        "pt": ""
+        "pt": "Sempre meu"
       },
       "sempre": {
         "en": [
@@ -825,19 +892,23 @@
           "The idea",
           "The final call"
         ],
-        "pt": []
+        "pt": [
+          "O desenho",
+          "A ideia",
+          "A decisão final"
+        ]
       },
       "para_voce_rotulo": {
         "en": "For you",
-        "pt": ""
+        "pt": "Para você"
       },
       "para_voce": {
         "en": "More tests in less time, with clear direction.",
-        "pt": ""
+        "pt": "Mais testes em menos tempo, com direção clara."
       },
       "link_ia": {
         "en": "How I use AI",
-        "pt": ""
+        "pt": "Como uso IA"
       }
     }
   }

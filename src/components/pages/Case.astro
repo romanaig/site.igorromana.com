@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 import TopBar from '../TopBar.astro';
 import Footer from '../Footer.astro';
 import '../../styles/case.css';
-import { getSite, getAllCases, t, paths, quoteHref, paragraphs, type Lang } from '../../lib/site';
+import { getSite, getAllCases, t, paths, quoteHref, paragraphs, etiqueta, type Lang } from '../../lib/site';
 
 interface Props { lang: Lang; id: string; alternate?: string }
 const { lang, id, alternate } = Astro.props;
@@ -46,10 +46,10 @@ const jsonld = [{
 </div>
 
 <section class="wrap" aria-label={t(ui.fatos, lang)}><dl class="ficha f2">
-<div class="cl">{p.logo && <span class="lg on"><img src={p.logo} alt={`${p.cliente} logo`}></span>}<div><dt>{t(p.ficha.cliente_rotulo, lang)}</dt><dd>{p.cliente}</dd>{t(p.ficha.cliente_sub, lang) && <span class="sub">{t(p.ficha.cliente_sub, lang)}</span>}</div></div>
+<div class="cl">{p.logo && <span class="lg on"><img src={p.logo} alt={t(ui.logo_de, lang).replace('{}', p.cliente)}></span>}<div><dt>{t(p.ficha.cliente_rotulo, lang)}</dt><dd>{p.cliente}</dd>{t(p.ficha.cliente_sub, lang) && <span class="sub">{t(p.ficha.cliente_sub, lang)}</span>}</div></div>
 <div class="ro"><dt>{t(ui.ficha.papel, lang)}</dt><dd>{t(p.papel, lang)}</dd></div>
 <div class="tm">{p.ficha.meio.map((m) => <Fragment><dt>{t(m.rotulo, lang)}</dt><dd>{t(m.valor, lang)}</dd></Fragment>)}</div>
-<div class="yr"><dt>{t(ui.ficha.ano, lang)}</dt><dd>{p.ano}</dd>{t(p.duracao, lang) && <Fragment><dt>{t(ui.ficha.duracao, lang)}</dt><dd>{t(p.duracao, lang)}</dd></Fragment>}<dt>{t(ui.ficha.status, lang)}</dt><dd>{p.etiqueta}</dd></div>
+<div class="yr"><dt>{t(ui.ficha.ano, lang)}</dt><dd>{p.ano}</dd>{t(p.duracao, lang) && <Fragment><dt>{t(ui.ficha.duracao, lang)}</dt><dd>{t(p.duracao, lang)}</dd></Fragment>}<dt>{t(ui.ficha.status, lang)}</dt><dd>{etiqueta(ui, p.etiqueta, lang)}</dd></div>
 </dl></section>
 
 <section class={`wrap sec${p.mix ? ' mix' : ''}`} aria-labelledby="b1">

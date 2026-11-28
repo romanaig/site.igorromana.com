@@ -1,0 +1,19 @@
+---
+// Cases em PT.
+// Cada página PT tem o próprio arquivo de rota, como em EN: o Astro junta o CSS de tudo que a rota importa,
+// e uma rota só para todas misturava os estilos das páginas.
+// A página só é gerada quando todos os campos pt dela estão preenchidos (regra do build, seção 5).
+import Case from '../../../components/pages/Case.astro';
+import { getSite, getCases, ptCompleto, paths } from '../../../lib/site';
+
+export async function getStaticPaths() {
+  if (!ptCompleto(await getSite())) return []; // textos globais e de interface primeiro
+  const cases = await getCases();
+  return cases.filter((c) => ptCompleto(c)).map((c) => ({
+    params: { slug: c.slug.pt },
+    props: { id: c.id, alternate: paths.project('en', c.slug) },
+  }));
+}
+const { id, alternate } = Astro.props;
+---
+<Case lang="pt" id={id} alternate={alternate} />

@@ -73,7 +73,16 @@ const plataforma = (url: string) => {
   return h;
 };
 
+/** Etiqueta (Aired, Internal…) no idioma da página; o valor no JSON continua em inglês. */
+export const etiqueta = (ui: { etiquetas: Record<string, Txt> }, v: string, lang: Lang) => t(ui.etiquetas[v], lang) || v;
+
+/** Nome do cliente; `cliente_pt` só existe quando o texto tem palavras em inglês ("Retail", "Personal"). */
+export const cliente = (a: { cliente: string; cliente_pt?: string }, lang: Lang) => (lang === 'pt' && a.cliente_pt ? a.cliente_pt : a.cliente);
+
+/** Rótulo de link extra: "Part 2" vira "Parte 2". Nomes de plataforma ficam como estão. */
+export const rotuloParte = (rotulo: string, ui: { parte: Txt }, lang: Lang) => rotulo.replace(/^Part\b/, t(ui.parte, lang));
+
 /** aria-label dos links de trabalho que abrem em nova aba: "Watch <título> (Vimeo, opens in a new tab)". */
-export const linkAria = (ui: { assistir: Txt; nova_aba: Txt }, lang: Lang) =>
+export const linkAria = (ui: { assistir: Txt; nova_aba: Txt; parte: Txt }, lang: Lang) =>
   (a: { titulo: Txt }, l: { url: string; rotulo: string }, i: number) =>
-    `${i === 0 ? t(ui.assistir, lang) : l.rotulo} ${t(a.titulo, lang)} (${plataforma(l.url)}, ${t(ui.nova_aba, lang)})`;
+    `${i === 0 ? t(ui.assistir, lang) : rotuloParte(l.rotulo, ui, lang)} ${t(a.titulo, lang)} (${plataforma(l.url)}, ${t(ui.nova_aba, lang)})`;

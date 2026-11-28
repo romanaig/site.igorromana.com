@@ -16,31 +16,31 @@
  "ficha": {
   "cliente_rotulo": {
    "en": "Client",
-   "pt": ""
+   "pt": "Cliente"
   },
   "cliente_sub": {
    "en": "Kids TV channel",
-   "pt": ""
+   "pt": "Canal infantil de TV"
   },
   "meio": [
    {
     "rotulo": {
      "en": "Studio",
-     "pt": ""
+     "pt": "Estúdio"
     },
     "valor": {
      "en": "Piloto TV",
-     "pt": ""
+     "pt": "Piloto TV"
     }
    },
    {
     "rotulo": {
      "en": "Team",
-     "pt": ""
+     "pt": "Equipe"
     },
     "valor": {
      "en": "Animation team of 3",
-     "pt": ""
+     "pt": "3 animadores"
     }
    }
   ]
@@ -48,36 +48,36 @@
  "etiqueta": "Aired",
  "titulo": {
   "en": "Gloob New Year",
-  "pt": ""
+  "pt": "Ano Novo Gloob"
  },
  "nome_card": {
   "en": "Gloob New Year",
-  "pt": ""
+  "pt": "Ano Novo Gloob"
  },
  "resumo": {
   "en": "Five animated scenes for Gloob's New Year campaign, with characters based on real influencers.",
-  "pt": ""
+  "pt": "Cinco cenas animadas para a campanha de Ano Novo do Gloob, com personagens baseados em influenciadores reais."
  },
  "papel": {
   "en": "Animation",
-  "pt": ""
+  "pt": "Animação"
  },
  "duracao": {
   "en": "1 week",
-  "pt": ""
+  "pt": "1 semana"
  },
  "blocos": {
   "desafio": {
    "en": "Gloob wanted a New Year spot starring characters based on real influencers. They had to move like those people: their energy, their timing. I animated five scenes at Piloto TV, alongside Ivan Franco and Ullisses Soares.\n\nThe bar was rhythm: every action organic and expressive, and readable inside the channel's loud, saturated art direction.",
-   "pt": ""
+   "pt": "O Gloob queria um filme de Ano Novo estrelado por personagens baseados em influenciadores reais. Eles tinham que se mexer como essas pessoas: a energia, o tempo delas. Animei cinco cenas na Piloto TV, ao lado de Ivan Franco e Ullisses Soares.\n\nA régua era o ritmo: cada ação orgânica, expressiva e legível dentro da direção de arte saturada e barulhenta do canal."
   },
   "processo": {
    "en": "In After Effects, the characters were cut-out puppets: every part on its own layer, animated by hand, keyframe by keyframe, with no rig. That kept every arc and overlap in my hands. For the acting, I filmed myself doing each action and used the footage as reference for weight and timing.\n\nThen I worked scene by scene on sync: where an action lands, how long a pose holds, how a move settles. I kept the motion clean so it didn't fight the saturated palette set by art director Enio Vital.",
-   "pt": ""
+   "pt": "No After Effects, os personagens eram bonecos de recorte: cada parte numa camada, animada à mão, quadro-chave por quadro-chave, sem rig. Assim cada arco e cada sobreposição ficaram na minha mão. Para a atuação, me filmei fazendo cada ação e usei o material como referência de peso e tempo.\n\nDepois trabalhei a sincronia cena a cena: onde a ação cai, quanto tempo a pose segura, como o movimento assenta. Mantive a animação limpa para não brigar com a paleta saturada definida pelo diretor de arte Enio Vital."
   },
   "resultado": {
    "en": "Five scenes in one week, for a 30-second spot in the 2022 New Year campaign, on air on the Gloob channel from November 2021. Directed by Alexandre Chalabi, edited by Jéssica Rodrigues. Hand-keyed cut-outs and my own acting reference kept each character close to the person behind it.",
-   "pt": ""
+   "pt": "Cinco cenas em uma semana, para um filme de 30 segundos da campanha de Ano Novo 2022, no ar no canal Gloob a partir de novembro de 2021. Direção de Alexandre Chalabi, montagem de Jéssica Rodrigues. Recortes animados à mão e minha própria referência de atuação deixaram cada personagem perto da pessoa por trás dele."
   }
  },
  "card": {
@@ -90,7 +90,7 @@
   "poster": "/media/gloob-aniversario/gloob_02.webp",
   "alt": {
    "en": "Loop from the spot: a kid inside an astronaut helmet",
-   "pt": ""
+   "pt": "Loop do filme: uma criança dentro de um capacete de astronauta"
   },
   "mascara": "r-canto"
  },
@@ -99,7 +99,7 @@
   "url": "https://vimeo.com/1201936732",
   "rotulo": {
    "en": "Watch the spot on Vimeo",
-   "pt": ""
+   "pt": "Ver o filme no Vimeo"
   },
   "id": "1201936732"
  },
@@ -110,48 +110,48 @@
    "src": "/media/gloob-aniversario/gloob_05.webp",
    "alt": {
     "en": "A boy with star eyes holds a magic lamp as a cut-out genie rises in a spiral",
-    "pt": ""
+    "pt": "Menino com olhos de estrela segura uma lâmpada mágica de onde sobe um gênio de recorte em espiral"
    },
    "classe": "q1",
    "legenda": {
     "en": "The genie",
-    "pt": ""
+    "pt": "O gênio"
    }
   },
   {
    "src": "/media/gloob-aniversario/gloob_08.webp",
    "alt": {
     "en": "A girl in a pink helmet rides a bike across a small planet in deep blue space",
-    "pt": ""
+    "pt": "Menina de capacete rosa pedala sobre um pequeno planeta no espaço azul"
    },
    "classe": "q2",
    "legenda": {
     "en": "Riding a planet",
-    "pt": ""
+    "pt": "Pedalando num planeta"
    }
   },
   {
    "src": "/media/gloob-aniversario/gloob_01.webp",
    "alt": {
     "en": "Photo collage of a kid as an astronaut, a hand passing a giant fry, on purple starry paper",
-    "pt": ""
+    "pt": "Colagem de uma criança astronauta e uma mão passando uma batata frita gigante, em papel roxo estrelado"
    },
    "classe": "q3",
    "legenda": {
     "en": "Space snack",
-    "pt": ""
+    "pt": "Lanche espacial"
    }
   },
   {
    "src": "/media/gloob-aniversario/gloob_10.webp",
    "alt": {
     "en": "A kid's head on a paper robot in giant sneakers, striding through a green paper city",
-    "pt": ""
+    "pt": "Cabeça de criança num robô de papel com tênis gigantes, andando por uma cidade verde de papel"
    },
    "classe": "q4",
    "legenda": {
     "en": "Robot walk",
-    "pt": ""
+    "pt": "Passeio de robô"
    }
   }
  ],
@@ -161,7 +161,7 @@
    "poster": "/media/gloob-aniversario/gloob_06.webp",
    "alt": {
     "en": "Animated loop: a smiling boy with star-shaped eyes",
-    "pt": ""
+    "pt": "Loop: menino sorridente com olhos em forma de estrela"
    },
    "classe": "s1",
    "mascara": "r-vertical",
@@ -172,7 +172,7 @@
    "poster": "/media/gloob-aniversario/gloob_03.webp",
    "alt": {
     "en": "Animated loop: a girl in a photo frame on top of a layered cake",
-    "pt": ""
+    "pt": "Loop: menina num porta-retrato em cima de um bolo de camadas"
    },
    "classe": "s2",
    "mascara": "r-tira-diagonal",
@@ -182,7 +182,7 @@
    "src": "/media/gloob-aniversario/gloob_09.webp",
    "alt": {
     "en": "A kid waves from a treehouse above a skyline of Christ the Redeemer, Eiffel Tower and Empire State",
-    "pt": ""
+    "pt": "Criança acena de uma casa na árvore sobre o Cristo Redentor, a Torre Eiffel e o Empire State"
    },
    "classe": "s3",
    "mascara": "r-diagonal"
@@ -191,7 +191,7 @@
    "src": "/media/gloob-aniversario/gloob_10.webp",
    "alt": {
     "en": "A kid's head on a paper robot in giant sneakers, striding through a green paper city",
-    "pt": ""
+    "pt": "Cabeça de criança num robô de papel com tênis gigantes, andando por uma cidade verde de papel"
    },
    "classe": "s4",
    "mascara": "r-canto"
@@ -214,7 +214,7 @@
   },
   "descricao": {
    "en": "Five After Effects scenes for Gloob's New Year campaign: characters based on real influencers, animated for rhythm and timing.",
-   "pt": ""
+   "pt": "Cinco cenas em After Effects para o Ano Novo do Gloob: personagens inspirados em influenciadores, animados no ritmo."
   },
   "og": "/media/og/gloob-aniversario.jpg"
  },
@@ -223,13 +223,13 @@
   "src": "/media/gloob-aniversario/gloob_04.webp",
   "alt": {
    "en": "Two boys bump fists with long knitted-texture arms over a red, purple and yellow starburst",
-   "pt": ""
+   "pt": "Dois meninos se cumprimentam com braços longos de textura de tricô sobre uma explosão vermelha, roxa e amarela"
   },
   "classe": "brief",
   "mascara": "r-canto"
  },
  "resultado_legenda": {
   "en": "Scenes from the spot. The loops run in black and white; hover for color.",
-  "pt": ""
+  "pt": "Cenas do filme. Os loops rodam em preto e branco; passe o mouse para ver a cor."
  }
 }

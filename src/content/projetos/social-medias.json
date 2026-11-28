@@ -16,31 +16,31 @@
  "ficha": {
   "cliente_rotulo": {
    "en": "Clients",
-   "pt": ""
+   "pt": "Clientes"
   },
   "cliente_sub": {
    "en": "Feed, stories and TikTok",
-   "pt": ""
+   "pt": "Feed, stories e TikTok"
   },
   "meio": [
    {
     "rotulo": {
      "en": "Agency",
-     "pt": ""
+     "pt": "Agência"
     },
     "valor": {
      "en": "Cappuccino",
-     "pt": ""
+     "pt": "Cappuccino"
     }
    },
    {
     "rotulo": {
      "en": "Team",
-     "pt": ""
+     "pt": "Equipe"
     },
     "valor": {
      "en": "Copy by Rodrigo Mahs, Vitor Salgueiro and Leticia Chinelato",
-     "pt": ""
+     "pt": "Redação de Rodrigo Mahs, Vitor Salgueiro e Leticia Chinelato"
     }
    }
   ]
@@ -48,32 +48,32 @@
  "etiqueta": "Aired",
  "titulo": {
   "en": "Social for four brands",
-  "pt": ""
+  "pt": "Social para quatro marcas"
  },
  "nome_card": {
   "en": "Social",
-  "pt": ""
+  "pt": "Social"
  },
  "resumo": {
   "en": "Feed posts, stories and TikToks for Universal, Blowtex, Ração Max and Hits, animated and cut at Cappuccino.",
-  "pt": ""
+  "pt": "Posts de feed, stories e TikToks para Universal, Blowtex, Ração Max e Hits, animados e editados na Cappuccino."
  },
  "papel": {
   "en": "Animation & edit",
-  "pt": ""
+  "pt": "Animação e edição"
  },
  "duracao": {
   "en": "1 week per piece",
-  "pt": ""
+  "pt": "1 semana por peça"
  },
  "blocos": {
   "desafio": {
    "en": "Social ships fast and in many formats. At Cappuccino I animated and edited pieces for four very different brands between 2024 and 2026, about a week each. Universal's Dia D needed teasers that hold a secret, and Minions & Monsters a story series with Kaká and Cafu for the 2026 World Cup.\n\nBlowtex sells condoms, so the posts had to be bold without turning vulgar. Ração Max wanted a pet telenovela. Hits needed nail colors that read in two seconds on TikTok.",
-   "pt": ""
+   "pt": "Social sai rápido e em muitos formatos. Na Cappuccino, animei e editei peças para quatro marcas bem diferentes entre 2024 e 2026, cerca de uma semana cada. O Dia D, da Universal, pedia teasers que guardassem segredo, e Minions & Monstros, uma série de stories com Kaká e Cafu para a Copa de 2026.\n\nA Blowtex vende camisinha, então os posts tinham que ser ousados sem ficar vulgares. A Ração Max queria uma novela pet. A Hits precisava de cores de esmalte lidas em dois segundos no TikTok."
   },
   "processo": {
    "en": "For Dia D, coordinates of Varginha and Chapada dos Veadeiros glitch on screen and resolve into the release date. For Blowtex, a roller-coaster ride does the talking on Orgasm Day, and the Hot and long-lasting lines get type that lands on the beat. For Minions, I treated the stories as one sequence, so each one picks up where the last stops. Entre Patas e Lambeijos plays a one-minute novela for Ração Max, cut like a soap opera.\n\nFor Hits, each polish color meets a look, ending on the colors that will mark 2026. Every piece came from one master project, cut to feed, 9:16 stories, TikTok and short versions. On Dia D, Minions and Orgasm Day: creative direction by Diego Araujo Torres, art direction by Guilherme Oliveira and Mariana Benedito.",
-   "pt": ""
+   "pt": "No Dia D, coordenadas de Varginha e da Chapada dos Veadeiros falham na tela e se resolvem na data de estreia. Na Blowtex, uma montanha-russa conta tudo no Dia do Orgasmo, e as linhas Hot e retardante ganham tipografia que cai na batida. Em Minions, tratei os stories como uma sequência só: cada um começa onde o anterior parou. Entre Patas e Lambeijos é uma novela de um minuto para a Ração Max, montada como folhetim.\n\nNa Hits, cada cor de esmalte encontra um look, até as cores que vão marcar 2026. Cada peça saiu de um projeto mestre, cortado para feed, stories 9:16, TikTok e versões curtas. Em Dia D, Minions e Dia do Orgasmo: direção de criação de Diego Araujo Torres, direção de arte de Guilherme Oliveira e Mariana Benedito."
   },
   "resultado": {
    "en": "",
@@ -90,7 +90,7 @@
   "poster": "/media/social-medias/montage.webp",
   "alt": {
    "en": "Montage cut between the pieces: Dia D, Minions, Blowtex, Ração Max and Hits",
-   "pt": ""
+   "pt": "Montagem com cortes entre as peças: Dia D, Minions, Blowtex, Ração Max e Hits"
   },
   "mascara": "r-vertical_v3"
  },
@@ -99,7 +99,7 @@
   "url": "#pieces",
   "rotulo": {
    "en": "Watch the pieces",
-   "pt": ""
+   "pt": "Ver as peças"
   }
  },
  "mix": false,
@@ -123,7 +123,7 @@
   },
   "descricao": {
    "en": "Social at Cappuccino: a glitch teaser for Universal's Dia D, Minions & Monsters stories with Kaká, a roller-coaster spot for Blowtex.",
-   "pt": ""
+   "pt": "Social na Cappuccino: teaser com glitch para o Dia D, stories de Minions & Monstros com Kaká e uma montanha-russa para Blowtex."
   },
   "og": "/media/og/social-medias.jpg"
  },
@@ -131,7 +131,7 @@
  "pecas": {
   "legenda": {
    "en": "All thirteen pieces, as they ran. Press play; sound on.",
-   "pt": ""
+   "pt": "As treze peças, como foram ao ar. Dê o play, com som."
   },
   "grupos": [
    {
@@ -139,11 +139,11 @@
     "rotulo": "b3",
     "titulo": {
      "en": "Minions & Monsters, 360",
-     "pt": ""
+     "pt": "Minions & Monstros, 360"
     },
     "texto": {
      "en": "The Minions & Monsters campaign went 360. These five stories with Kaká and Cafu ran on Universal's social channels, while the same campaign played in cinemas and on TV.",
-     "pt": ""
+     "pt": "A campanha de Minions & Monstros foi 360. Estes cinco stories com Kaká e Cafu rodaram nas redes da Universal, enquanto a mesma campanha passava no cinema e na TV."
     },
     "escuro": true,
     "classe": "mm5",
@@ -154,11 +154,11 @@
       "proporcao": "9/16",
       "titulo": {
        "en": "Minions & Monsters: Cafu and Kaká",
-       "pt": ""
+       "pt": "Minions & Monstros: Cafu e Kaká"
       },
       "legenda": {
        "en": "Universal · story 1 · 0:44",
-       "pt": ""
+       "pt": "Universal · story 1 · 0:44"
       }
      },
      {
@@ -167,11 +167,11 @@
       "proporcao": "9/16",
       "titulo": {
        "en": "Minions & Monsters: Kaká",
-       "pt": ""
+       "pt": "Minions & Monstros: Kaká"
       },
       "legenda": {
        "en": "Universal · story 3 · 0:13",
-       "pt": ""
+       "pt": "Universal · story 3 · 0:13"
       }
      },
      {
@@ -180,11 +180,11 @@
       "proporcao": "9/16",
       "titulo": {
        "en": "Minions & Monsters: Cafu",
-       "pt": ""
+       "pt": "Minions & Monstros: Cafu"
       },
       "legenda": {
        "en": "Universal · story 3 · 0:28",
-       "pt": ""
+       "pt": "Universal · story 3 · 0:28"
       }
      },
      {
@@ -193,11 +193,11 @@
       "proporcao": "9/16",
       "titulo": {
        "en": "Minions & Monsters: Kaká",
-       "pt": ""
+       "pt": "Minions & Monstros: Kaká"
       },
       "legenda": {
        "en": "Universal · story 4 · 0:19",
-       "pt": ""
+       "pt": "Universal · story 4 · 0:19"
       }
      },
      {
@@ -206,11 +206,11 @@
       "proporcao": "9/16",
       "titulo": {
        "en": "Minions & Monsters: Cafu",
-       "pt": ""
+       "pt": "Minions & Monstros: Cafu"
       },
       "legenda": {
        "en": "Universal · story 4 · 0:24",
-       "pt": ""
+       "pt": "Universal · story 4 · 0:24"
       }
      }
     ]
@@ -220,7 +220,7 @@
     "rotulo": "b4",
     "titulo": {
      "en": "More from the feed",
-     "pt": ""
+     "pt": "Mais do feed"
     },
     "texto": {
      "en": "",
@@ -235,11 +235,11 @@
       "proporcao": "4/5",
       "titulo": {
        "en": "Dia D: the coordinates teaser",
-       "pt": ""
+       "pt": "Dia D: o teaser das coordenadas"
       },
       "legenda": {
        "en": "Universal · feed · 0:21",
-       "pt": ""
+       "pt": "Universal · feed · 0:21"
       }
      },
      {
@@ -248,11 +248,11 @@
       "proporcao": "9/16",
       "titulo": {
        "en": "Dia D: number one film of the weekend",
-       "pt": ""
+       "pt": "Dia D: filme número um do fim de semana"
       },
       "legenda": {
        "en": "Universal · stories · 0:06",
-       "pt": ""
+       "pt": "Universal · stories · 0:06"
       }
      },
      {
@@ -261,11 +261,11 @@
       "proporcao": "9/16",
       "titulo": {
        "en": "Dia D: the Omelete review",
-       "pt": ""
+       "pt": "Dia D: a crítica do Omelete"
       },
       "legenda": {
        "en": "Universal · stories · 0:06",
-       "pt": ""
+       "pt": "Universal · stories · 0:06"
       }
      },
      {
@@ -274,11 +274,11 @@
       "proporcao": "9/16",
       "titulo": {
        "en": "Orgasm Day: the roller coaster",
-       "pt": ""
+       "pt": "Dia do Orgasmo: a montanha-russa"
       },
       "legenda": {
        "en": "Blowtex · stories · 0:11",
-       "pt": ""
+       "pt": "Blowtex · stories · 0:11"
       }
      },
      {
@@ -287,11 +287,11 @@
       "proporcao": "1/1",
       "titulo": {
        "en": "Blowtex Hot",
-       "pt": ""
+       "pt": "Blowtex Hot"
       },
       "legenda": {
        "en": "Blowtex · feed · 0:11",
-       "pt": ""
+       "pt": "Blowtex · feed · 0:11"
       }
      },
      {
@@ -300,11 +300,11 @@
       "proporcao": "9/16",
       "titulo": {
        "en": "Forget the rush",
-       "pt": ""
+       "pt": "Esqueça a pressa"
       },
       "legenda": {
        "en": "Blowtex · TikTok · 0:12",
-       "pt": ""
+       "pt": "Blowtex · TikTok · 0:12"
       }
      },
      {
@@ -313,11 +313,11 @@
       "proporcao": "9/16",
       "titulo": {
        "en": "Colors that meet looks",
-       "pt": ""
+       "pt": "Cores que encontram looks"
       },
       "legenda": {
        "en": "Hits · TikTok · 0:29",
-       "pt": ""
+       "pt": "Hits · TikTok · 0:29"
       }
      },
      {
@@ -326,11 +326,11 @@
       "proporcao": "3/5",
       "titulo": {
        "en": "Entre Patas e Lambeijos, a pet novela",
-       "pt": ""
+       "pt": "Entre Patas e Lambeijos, uma novela pet"
       },
       "legenda": {
        "en": "Ração Max · feed · 1:02",
-       "pt": ""
+       "pt": "Ração Max · feed · 1:02"
       }
      }
     ]

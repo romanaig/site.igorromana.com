@@ -16,31 +16,31 @@
  "ficha": {
   "cliente_rotulo": {
    "en": "Client",
-   "pt": ""
+   "pt": "Cliente"
   },
   "cliente_sub": {
    "en": "Kimberly-Clark",
-   "pt": ""
+   "pt": "Kimberly-Clark"
   },
   "meio": [
    {
     "rotulo": {
      "en": "Production",
-     "pt": ""
+     "pt": "Produção"
     },
     "valor": {
      "en": "PlayGround Brasil",
-     "pt": ""
+     "pt": "PlayGround Brasil"
     }
    },
    {
     "rotulo": {
      "en": "Team",
-     "pt": ""
+     "pt": "Equipe"
     },
     "valor": {
      "en": "5 credited",
-     "pt": ""
+     "pt": "5 creditados"
     }
    }
   ]
@@ -48,36 +48,36 @@
  "etiqueta": "Aired",
  "titulo": {
   "en": "Bathrooms that change lives",
-  "pt": ""
+  "pt": "Banheiros que mudam vidas"
  },
  "nome_card": {
   "en": "Neve",
-  "pt": ""
+  "pt": "Neve"
  },
  "resumo": {
   "en": "Art direction, illustration and storyboard for a Neve and PlayGround documentary on bringing sanitation to people who live without it.",
-  "pt": ""
+  "pt": "Direção de arte, ilustração e storyboard para um documentário de Neve e PlayGround sobre levar saneamento a quem vive sem ele."
  },
  "papel": {
   "en": "Art direction, illustration & storyboard",
-  "pt": ""
+  "pt": "Direção de arte, ilustração e storyboard"
  },
  "duracao": {
   "en": "3 weeks",
-  "pt": ""
+  "pt": "3 semanas"
  },
  "blocos": {
   "desafio": {
    "en": "Neve and PlayGround Brasil made a documentary about Banheiros Mudam Vidas, a program that backs low-cost sanitation, like biodigesters, in a country where half the people lack basic sanitation. My job was the look: illustrated scenes that kept the campaign's palette and textures.\n\nThe brief asked for a lot to look at in every scene. The deadline was short, and the art had to be easy for a small animation team to pick up and move.",
-   "pt": ""
+   "pt": "Neve e PlayGround Brasil fizeram um documentário sobre o Banheiros Mudam Vidas, programa que apoia saneamento de baixo custo, como biodigestores, num país em que metade das pessoas não tem saneamento básico. Meu trabalho era o visual: cenas ilustradas que mantivessem a paleta e as texturas da campanha.\n\nO briefing pedia muita coisa para olhar em cada cena. O prazo era curto, e a arte precisava ser fácil para uma equipe pequena de animação pegar e mover."
   },
   "processo": {
    "en": "I drew the concept and the storyboard by hand. Paper gives the line more weight and the compositions more structure. Because I animate, I drew with the motion already in mind.\n\nThe storyboard fixed the camera move for every scene, so I built one layout the camera could travel through, from one setting to the next. Then I finished each scene digitally, one by one, in files the animators could pick up and move fast on a short deadline. I also left a library of assets and textures, so the editors could keep building the film on their own.",
-   "pt": ""
+   "pt": "Desenhei o conceito e o storyboard à mão. O papel dá mais peso ao traço e mais estrutura às composições. Como animo, desenhei já pensando no movimento.\n\nO storyboard fixou o movimento de câmera de cada cena, então montei um único layout por onde a câmera podia passear, de um cenário ao outro. Depois finalizei cada cena no digital, uma a uma, em arquivos que os animadores podiam pegar e mover rápido num prazo curto. Também deixei uma biblioteca de assets e texturas para os editores seguirem construindo o filme."
   },
   "resultado": {
    "en": "A 7-minute documentary released on PlayGround Brasil's YouTube channel in October 2020, directed by Wudd, Danilo Pontes and Leonardo Trintinalia, animated by Felipe Braidott and Leonardo Trintinalia.\n\nThe hand-drawn line made it through the digital finish and frames the people telling their stories.",
-   "pt": ""
+   "pt": "Um documentário de 7 minutos lançado no canal da PlayGround Brasil no YouTube em outubro de 2020, com direção de Wudd, Danilo Pontes e Leonardo Trintinalia e animação de Felipe Braidott e Leonardo Trintinalia.\n\nO traço feito à mão atravessou a finalização digital e emoldura quem conta a própria história."
   }
  },
  "card": {
@@ -90,7 +90,7 @@
   "poster": "/media/neve-banheiros/neve_1.webp",
   "alt": {
    "en": "Loop from the film: stacked houses on a hill with a blue stream in front",
-   "pt": ""
+   "pt": "Loop do filme: casas empilhadas num morro com um riacho azul à frente"
   },
   "mascara": "r-tira"
  },
@@ -99,7 +99,7 @@
   "url": "https://www.youtube.com/watch?v=ByFQ06qm7hQ",
   "rotulo": {
    "en": "Watch the documentary on YouTube",
-   "pt": ""
+   "pt": "Ver o documentário no YouTube"
   }
  },
  "mix": true,
@@ -109,55 +109,55 @@
    "src": "/media/neve-banheiros/raff1.webp",
    "alt": {
     "en": "Six colored-pencil storyboard sketches: hills, stacked houses, a lone figure, a spiral, a house under a tree",
-    "pt": ""
+    "pt": "Seis esboços de storyboard a lápis de cor: morros, casas empilhadas, uma figura sozinha, uma espiral, uma casa sob a árvore"
    },
    "classe": "q1",
    "legenda": {
     "en": "Storyboard drawn by hand, before any pixel",
-    "pt": ""
+    "pt": "Storyboard à mão, antes de qualquer pixel"
    }
   },
   {
    "src": "/media/neve-banheiros/raff2.webp",
    "alt": {
     "en": "Photos of six interviewees above the illustrated scene where they appear as characters",
-    "pt": ""
+    "pt": "Fotos de seis entrevistados acima da cena ilustrada em que aparecem como personagens"
    },
    "classe": "q2",
    "legenda": {
     "en": "Real interviewees, redrawn as characters",
-    "pt": ""
+    "pt": "Entrevistados reais redesenhados como personagens"
    }
   },
   {
    "src": "/media/neve-banheiros/01.webp",
    "alt": {
     "en": "Several scenes joined into one layout, with red camera frames and arrows showing the move",
-    "pt": ""
+    "pt": "Várias cenas unidas num só layout, com quadros de câmera e setas vermelhas mostrando o movimento"
    },
    "classe": "q3",
    "legenda": {
     "en": "One layout, camera path drawn in red",
-    "pt": ""
+    "pt": "Um layout só, caminho da câmera em vermelho"
    }
   },
   {
    "src": "/media/neve-banheiros/raff3.webp",
    "alt": {
     "en": "Wine, gold and blue palette swatches beside textures, photos and an illustrated woman and house",
-    "pt": ""
+    "pt": "Amostras de cor vinho, ouro e azul ao lado de texturas, fotos e uma mulher e uma casa ilustradas"
    },
    "classe": "q4",
    "legenda": {
     "en": "Palette and textures carried from the campaign",
-    "pt": ""
+    "pt": "Paleta e texturas vindas da campanha"
    }
   },
   {
    "src": "/media/neve-banheiros/raff4.webp",
    "alt": {
     "en": "Sketchbook spread with pencil studies of tree trunks and rounded stone shapes",
-    "pt": ""
+    "pt": "Página dupla de caderno com estudos a lápis de troncos e pedras arredondadas"
    },
    "classe": "q5",
    "estilo": "--h:260px",
@@ -165,14 +165,14 @@
    "rasgado": true,
    "legenda": {
     "en": "Sketchbook: trunks and stones",
-    "pt": ""
+    "pt": "Caderno: troncos e pedras"
    }
   },
   {
    "src": "/media/neve-banheiros/raff5.webp",
    "alt": {
     "en": "Sketchbook spread with pencil studies of potted plants and leaves",
-    "pt": ""
+    "pt": "Página dupla de caderno com estudos a lápis de plantas em vasos e folhas"
    },
    "classe": "q6",
    "estilo": "--h:300px",
@@ -180,14 +180,14 @@
    "rasgado": true,
    "legenda": {
     "en": "Sketchbook: plants for the asset library",
-    "pt": ""
+    "pt": "Caderno: plantas para a biblioteca de assets"
    }
   },
   {
    "src": "/media/neve-banheiros/raff6.webp",
    "alt": {
     "en": "Sketchbook spread with pencil studies of leaf shapes and handwritten notes",
-    "pt": ""
+    "pt": "Página dupla de caderno com formas de folhas e anotações à mão"
    },
    "classe": "q7",
    "estilo": "--h:240px",
@@ -195,19 +195,19 @@
    "rasgado": true,
    "legenda": {
     "en": "Sketchbook: leaf shapes",
-    "pt": ""
+    "pt": "Caderno: formas de folhas"
    }
   },
   {
    "src": "/media/neve-banheiros/05.webp",
    "alt": {
     "en": "Three scenes side by side in one wide layout, red frames and arrows marking the camera travel",
-    "pt": ""
+    "pt": "Três cenas lado a lado num layout largo, com quadros e setas vermelhas marcando o percurso da câmera"
    },
    "classe": "q8",
    "legenda": {
     "en": "Camera travel planned across three settings",
-    "pt": ""
+    "pt": "Percurso de câmera planejado em três cenários"
    }
   }
  ],
@@ -216,7 +216,7 @@
    "src": "/media/neve-banheiros/neve_3.mp4",
    "alt": {
     "en": "Loop: animated title text over illustrated rooftops and power lines",
-    "pt": ""
+    "pt": "Loop: título animado sobre telhados e fios ilustrados"
    },
    "classe": "s1",
    "mascara": "r-tira",
@@ -227,7 +227,7 @@
    "src": "/media/neve-banheiros/08.webp",
    "alt": {
     "en": "Small figure walking under a pale ringed sun, framed by wine-colored plants",
-    "pt": ""
+    "pt": "Figura pequena caminhando sob um sol pálido com anel, entre plantas cor de vinho"
    },
    "classe": "s2",
    "mascara": "r-vertical_v2"
@@ -236,7 +236,7 @@
    "src": "/media/neve-banheiros/09_2.webp",
    "alt": {
     "en": "Illustrated hillside of stacked houses among wine-colored trees, a path in front",
-    "pt": ""
+    "pt": "Morro ilustrado de casas empilhadas entre árvores cor de vinho, com um caminho à frente"
    },
    "classe": "s3",
    "mascara": "r-pedaco"
@@ -245,7 +245,7 @@
    "src": "/media/neve-banheiros/06.webp",
    "alt": {
     "en": "Cross-section of a house linked by pipes to an underground biodigester and a filter bed",
-    "pt": ""
+    "pt": "Corte de uma casa ligada por canos a um biodigestor subterrâneo e um filtro"
    },
    "classe": "s4",
    "mascara": "r-canto"
@@ -270,7 +270,7 @@
   },
   "descricao": {
    "en": "Art direction, illustration and storyboard for Neve and PlayGround: hand-drawn scenes built for a camera that travels through the film.",
-   "pt": ""
+   "pt": "Direção de arte, ilustração e storyboard para Neve e PlayGround: cenas desenhadas à mão para uma câmera que atravessa o filme."
   },
   "og": "/media/og/neve-banheiros.jpg"
  },
@@ -279,13 +279,13 @@
   "src": "/media/neve-banheiros/capa.webp",
   "alt": {
    "en": "Title card for Banheiros Mudam Vidas: a woman in red among golden leaves, in Neve's wine and gold palette",
-   "pt": ""
+   "pt": "Cartela de Banheiros Mudam Vidas: mulher de vermelho entre folhas douradas, na paleta vinho e ouro da Neve"
   },
   "classe": "brief",
   "mascara": "r-canto"
  },
  "resultado_legenda": {
   "en": "Frames from the finished film. The loop runs in black and white; hover for color.",
-  "pt": ""
+  "pt": "Quadros do filme final. O loop roda em preto e branco; passe o mouse para ver a cor."
  }
 }

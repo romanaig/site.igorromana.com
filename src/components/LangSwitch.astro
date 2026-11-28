@@ -1,0 +1,15 @@
+---
+// Botão de idioma "EN / PT": os dois sempre visíveis, o atual sublinhado; leva à mesma página no outro idioma.
+import { getSite, t, type Lang } from '../lib/site';
+interface Props { lang: Lang; href: string }
+const { lang, href } = Astro.props;
+const site = await getSite();
+const outro = lang === 'en' ? 'pt-BR' : 'en';
+// nome acessível no idioma de destino, começando pelo texto visível
+const nome = `EN / PT: ${t(site.ui.trocar_idioma, lang)}`;
+---
+<a class="hv k3 lsw" href={href} hreflang={outro} lang={outro} aria-label={nome}><span class:list={[{ on: lang === 'en' }]}>EN</span>{' / '}<span class:list={[{ on: lang === 'pt' }]}>PT</span></a>
+<style is:global>
+.nav a.lsw{white-space:pre}
+.lsw .on{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px;font-weight:700}
+</style>
