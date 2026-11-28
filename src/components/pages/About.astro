@@ -3,6 +3,7 @@
 import Base from '../../layouts/Base.astro';
 import TopBar from '../TopBar.astro';
 import Footer from '../Footer.astro';
+import HowIWork from '../HowIWork.astro';
 import '../../styles/about.css';
 import decor from '../../data/decor-about.json';
 import { getSite, t, paths, quoteHref, paragraphs, type Lang } from '../../lib/site';
@@ -48,6 +49,8 @@ const descricao = `${t(a.lead, lang)} ${paragraphs(t(a.texto, lang))[0]}`.slice(
 <div class="ai"><h2 class="t h2" id="ai-h"><span class="hv hv-t k3">{t(a.ia_titulo, lang)}</span></h2>
 <p class="box">{paragraphs(t(a.ia, lang)).map((p, i) => <Fragment>{i > 0 && <Fragment><br /><br /></Fragment>}{p}</Fragment>)}</p></div>
 </div></section>
+
+<HowIWork lang={lang} linkIa={false} wrap />
 
 <section class="art toner" aria-labelledby="art-h">
 <Fragment set:html={decor.art} />

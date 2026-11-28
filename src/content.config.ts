@@ -43,6 +43,12 @@ const site = defineCollection({
     servicos: Llist,
     seo: z.object({ titulo: L, descricao: L, og: midia }),
     analytics: z.object({ cloudflare_token: z.string() }),
+    // Seção "How I work" (infográfico da home, repetido no About). Aprovado em 28/11/2026.
+    processo: z.object({
+      rotulo: L, titulo: Llist, lead: L,
+      etapas: z.array(z.object({ titulo: L, texto: L, chips: Llist, ganhos: Llist.optional(), nota: L.optional() })).length(4),
+      loop: L, sempre_rotulo: L, sempre: Llist, para_voce_rotulo: L, para_voce: L, link_ia: L,
+    }),
     ui: z.record(z.string(), z.any()),
   }),
 });

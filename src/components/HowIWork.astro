@@ -1,0 +1,68 @@
+---
+// Seção "How I work" (prancha Home do canvas, logo depois dos cases; repetida no About depois de "How I use AI").
+// Textos em src/content/site.json → processo. Traços escaneados: classes .b / .b-* do CSS da página.
+import '../styles/howiwork.css';
+import { getSite, t, paths, type Lang } from '../lib/site';
+
+interface Props { lang: Lang; linkIa?: boolean; wrap?: boolean }
+const { lang, linkIa = true, wrap = false } = Astro.props;
+const site = await getSite();
+const p = site.processo;
+const tl = (v: { en: string[]; pt: string[] }) => (lang === 'pt' && v.pt.length ? v.pt : v.en);
+const [e1, e2, e3, e4] = p.etapas;
+const [h1, h2, h3] = tl(p.titulo);
+const sempre = tl(p.sempre);
+const xerox = (i: number) => i % 2 === 1; // chips da máquina (03) em cinza xerox
+---
+<section class={`sec hw${wrap ? ' wrap' : ''}`} id="how-i-work" aria-labelledby="hw-h">
+<div class="hw-wrap">
+<div class="hw-head">
+<p class="hw-eye">{t(p.rotulo, lang)}</p>
+<h2 class="t hw-h2" id="hw-h">{h1.replace(/\S+$/, '')}<span class="hw-rel">{h1.match(/\S+$/)?.[0]}<span class="hw-tr b b-circulo_b hw-c1" aria-hidden="true"></span></span><br />{h2}<br /><span class="hw-rel">{h3}<span class="hw-tr b b-sublinhado_c hw-u1" aria-hidden="true"></span></span></h2>
+<p class="hw-lead">{t(p.lead, lang)}</p>
+</div>
+
+<ol class="hw-g4">
+<li class="hw-card hw-papel">
+<span class="hw-num" aria-hidden="true">01</span>
+<h3 class="hw-ttl">{t(e1.titulo, lang)}<span class="hw-tr b b-sublinhado_a hw-u2" aria-hidden="true"></span></h3>
+<p class="hw-txt">{t(e1.texto, lang)}</p>
+<ul class="hw-chips hw-fim">{tl(e1.chips).map((c) => <li class="hw-chip">{c}</li>)}</ul>
+</li>
+<li class="hw-card hw-xerox hw-grid">
+<span class="hw-num" aria-hidden="true">02</span>
+<h3 class="hw-ttl">{t(e2.titulo, lang)}</h3>
+<p class="hw-txt">{t(e2.texto, lang)}</p>
+<ul class="hw-chips">{tl(e2.chips).map((c) => <li class="hw-chip hw-cx">{c}</li>)}</ul>
+{e2.ganhos && <ul class="hw-ganhos hw-fim">{tl(e2.ganhos).map((g) => <li>{g}</li>)}</ul>}
+</li>
+<li class="hw-card hw-dupla">
+<span class="hw-num" aria-hidden="true">03</span>
+<h3 class="hw-ttl">{t(e3.titulo, lang)}</h3>
+<p class="hw-txt">{t(e3.texto, lang)}</p>
+<ul class="hw-pp hw-fim">{tl(e3.chips).map((c, i) => <li class={`hw-chip${xerox(i) ? ' hw-cx hw-dir' : ''}`}>{c}</li>)}</ul>
+</li>
+<li class="hw-card hw-papel hw-grid">
+<span class="hw-num" aria-hidden="true">04<span class="hw-tr b b-circulo_a hw-c2" aria-hidden="true"></span></span>
+<h3 class="hw-ttl">{t(e4.titulo, lang)}</h3>
+<p class="hw-txt">{t(e4.texto, lang)}</p>
+<ul class="hw-chips">{tl(e4.chips).map((c, i) => <li class={`hw-chip${i === 1 ? ' hw-escuro' : ''}`}>{c}</li>)}</ul>
+{e4.nota && <p class="hw-nota hw-fim">{t(e4.nota, lang)}</p>}
+</li>
+</ol>
+
+<div class="hw-loop" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M87.5 0 V52 H12.5 V10" fill="none" stroke="#1B1A18" stroke-width="2" stroke-dasharray="6 5" vector-effect="non-scaling-stroke"></path><path d="M11.3 24 L12.5 8 L13.7 24" fill="none" stroke="#1B1A18" stroke-width="2" vector-effect="non-scaling-stroke"></path></svg><span>{t(p.loop, lang)}</span></div>
+
+<div class="toner hw-band">
+<div class="hw-col">
+<p class="hw-eye hw-eye-d">{t(p.sempre_rotulo, lang)}</p>
+<p class="t hw-sempre">{sempre.map((s, i) => i === sempre.length - 1 ? <span class="hw-rel">{s}<span class="hw-tr b b-circulo_b hw-c3" aria-hidden="true"></span></span> : <span>{s}</span>)}</p>
+</div>
+<div class="hw-col hw-voce">
+<p class="hw-eye hw-eye-d">{t(p.para_voce_rotulo, lang)}</p>
+<p class="hw-voce-t">{t(p.para_voce, lang)}</p>
+{linkIa && <a class="hw-ia" href={`${paths.about(lang)}#ai-h`}>{t(p.link_ia, lang)}</a>}
+</div>
+</div>
+</div>
+</section>

@@ -3,6 +3,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Footer from '../Footer.astro';
+import HowIWork from '../HowIWork.astro';
 import '../../styles/home.css';
 import decor from '../../data/decor-home.json';
 import { getSite, getAllCases, t, paths, quoteHref, linkAria, type Lang } from '../../lib/site';
@@ -68,6 +69,8 @@ const jsonld = [{
 </a>))}
 </div>
 </section>
+
+<HowIWork lang={lang} />
 
 <section class="band toner" aria-label={t(ui.mesa_rotulo, lang)}>
 <Fragment set:html={decor.band} />

@@ -706,6 +706,139 @@
           "pt": ""
         }
       }
+    },
+    "processo": {
+      "rotulo": {
+        "en": "How I work",
+        "pt": ""
+      },
+      "titulo": {
+        "en": [
+          "Starts on paper.",
+          "Speeds up on screen.",
+          "Decided by me."
+        ],
+        "pt": []
+      },
+      "lead": {
+        "en": "A job moves in four steps. Paper sets the rules, the machine speeds them up, the numbers decide.",
+        "pt": ""
+      },
+      "etapas": [
+        {
+          "titulo": {
+            "en": "Analog",
+            "pt": ""
+          },
+          "texto": {
+            "en": "I start on paper because that is how the brain works. Analog. Sketch, storyboard, cut-outs: the rules of the piece are set here.",
+            "pt": ""
+          },
+          "chips": {
+            "en": [
+              "Brief + context",
+              "Sketch",
+              "Storyboard",
+              "Cut-outs"
+            ],
+            "pt": []
+          }
+        },
+        {
+          "titulo": {
+            "en": "Synthetic",
+            "pt": ""
+          },
+          "texto": {
+            "en": "Then it goes fast, inside the rules the paper set. It helps build a solid context, so less time goes to the search and more to the decision.",
+            "pt": ""
+          },
+          "chips": {
+            "en": [
+              "Research",
+              "References",
+              "Directions"
+            ],
+            "pt": []
+          },
+          "ganhos": {
+            "en": [
+              "Time",
+              "Focus",
+              "Accuracy"
+            ],
+            "pt": []
+          }
+        },
+        {
+          "titulo": {
+            "en": "Ping-pong",
+            "pt": ""
+          },
+          "texto": {
+            "en": "Pencil adjusts, machine iterates, back and forth until the edges blur.",
+            "pt": ""
+          },
+          "chips": {
+            "en": [
+              "Pencil adjusts",
+              "Machine iterates",
+              "Pencil adjusts",
+              "Machine iterates"
+            ],
+            "pt": []
+          }
+        },
+        {
+          "titulo": {
+            "en": "Test",
+            "pt": ""
+          },
+          "texto": {
+            "en": "Quick tests bring the numbers. The numbers decide: improve it, or close it.",
+            "pt": ""
+          },
+          "chips": {
+            "en": [
+              "Improve",
+              "Close"
+            ],
+            "pt": []
+          },
+          "nota": {
+            "en": "Every test logged, every call explained.",
+            "pt": ""
+          }
+        }
+      ],
+      "loop": {
+        "en": "frees hours for context",
+        "pt": ""
+      },
+      "sempre_rotulo": {
+        "en": "Always mine",
+        "pt": ""
+      },
+      "sempre": {
+        "en": [
+          "The drawing",
+          "The idea",
+          "The final call"
+        ],
+        "pt": []
+      },
+      "para_voce_rotulo": {
+        "en": "For you",
+        "pt": ""
+      },
+      "para_voce": {
+        "en": "More tests in less time, with clear direction.",
+        "pt": ""
+      },
+      "link_ia": {
+        "en": "How I use AI",
+        "pt": ""
+      }
     }
   }
 }
