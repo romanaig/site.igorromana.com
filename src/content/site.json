@@ -1,6 +1,6 @@
 {
   "site": {
-    "indexar": false,
+    "indexar": true,
     "nome": "Igor Romana",
     "url": "https://igorromana.com",
     "titulo": {
