@@ -130,8 +130,9 @@ body{margin:0;background:var(--papel)}
 .sc{max-width:60%}
 .hero{height:780px;padding:16px 24px 24px}
 .nav{gap:16px}
-/* menu do topo: não invade o botão de pausa; quebra em duas linhas quando não cabe (PT) */
-.hero .nav{flex-wrap:wrap;margin-left:52px;gap:0 12px;font-size:15px}.hero .nav a{padding:0 2px}
+/* menu do topo: uma linha só ao lado do botão de pausa, também em PT (palavras mais longas);
+   a letra e o espaço encolhem com a largura da tela. A quebra fica só de reserva para telas abaixo de 320 px. */
+.hero .nav{flex-wrap:wrap;margin-left:48px;gap:0 clamp(6px,calc(10vw - 26px),14px);font-size:clamp(12px,3.5vw,15px)}.hero .nav a{padding:0}
 .hero-row{flex-direction:column;align-items:flex-start;gap:16px}
 .play i{width:64px;height:64px}
 .strip{flex-direction:column;align-items:flex-start;padding:24px;gap:16px}
